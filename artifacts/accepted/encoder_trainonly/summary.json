@@ -1,0 +1,426 @@
+{
+  "cells": [
+    {
+      "dataset": "gc",
+      "encoder": "minilm",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.3856638967990875,
+      "val_MRR": 0.3737858235836029,
+      "best_epoch": 19,
+      "epochs_ran": 29,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/gc_s42/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "minilm",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.38466575741767883,
+      "val_MRR": 0.37414902448654175,
+      "best_epoch": 16,
+      "epochs_ran": 26,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/gc_s43/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "minilm",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.38590511679649353,
+      "val_MRR": 0.3745698630809784,
+      "best_epoch": 16,
+      "epochs_ran": 26,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/gc_s44/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "bert",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.2865036129951477,
+      "val_MRR": 0.27446359395980835,
+      "best_epoch": 21,
+      "epochs_ran": 31,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/gc_bert_s42/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "bert",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.28556305170059204,
+      "val_MRR": 0.2742021679878235,
+      "best_epoch": 18,
+      "epochs_ran": 28,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/gc_bert_s43/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "bert",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.2883734703063965,
+      "val_MRR": 0.27610522508621216,
+      "best_epoch": 26,
+      "epochs_ran": 36,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/gc_bert_s44/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "roberta",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.3013502061367035,
+      "val_MRR": 0.2858021855354309,
+      "best_epoch": 21,
+      "epochs_ran": 31,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/gc_roberta_s42/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "roberta",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.30331510305404663,
+      "val_MRR": 0.2867515981197357,
+      "best_epoch": 25,
+      "epochs_ran": 35,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/gc_roberta_s43/metrics.json"
+    },
+    {
+      "dataset": "gc",
+      "encoder": "roberta",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.29970046877861023,
+      "val_MRR": 0.28575512766838074,
+      "best_epoch": 20,
+      "epochs_ran": 30,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/gc_roberta_s44/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "minilm",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.22622577846050262,
+      "val_MRR": 0.31501156091690063,
+      "best_epoch": 12,
+      "epochs_ran": 22,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/mc_s42/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "minilm",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.2258952111005783,
+      "val_MRR": 0.3146379888057709,
+      "best_epoch": 13,
+      "epochs_ran": 23,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/mc_s43/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "minilm",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.22766365110874176,
+      "val_MRR": 0.31413376331329346,
+      "best_epoch": 16,
+      "epochs_ran": 26,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/mc_s44/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "bert",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.18008725345134735,
+      "val_MRR": 0.2583441436290741,
+      "best_epoch": 26,
+      "epochs_ran": 36,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mc_bert_s42/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "bert",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.17580410838127136,
+      "val_MRR": 0.2566285729408264,
+      "best_epoch": 20,
+      "epochs_ran": 30,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mc_bert_s43/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "bert",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.1777515411376953,
+      "val_MRR": 0.2562951445579529,
+      "best_epoch": 19,
+      "epochs_ran": 29,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mc_bert_s44/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "roberta",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.21053431928157806,
+      "val_MRR": 0.2869200110435486,
+      "best_epoch": 30,
+      "epochs_ran": 40,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mc_roberta_s42/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "roberta",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.20939692854881287,
+      "val_MRR": 0.28238606452941895,
+      "best_epoch": 35,
+      "epochs_ran": 40,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mc_roberta_s43/metrics.json"
+    },
+    {
+      "dataset": "mc",
+      "encoder": "roberta",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.20949852466583252,
+      "val_MRR": 0.28308001160621643,
+      "best_epoch": 30,
+      "epochs_ran": 40,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mc_roberta_s44/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "minilm",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.20901456475257874,
+      "val_MRR": 0.3167613744735718,
+      "best_epoch": 32,
+      "epochs_ran": 40,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/mf_s42/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "minilm",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.21055437624454498,
+      "val_MRR": 0.31148070096969604,
+      "best_epoch": 26,
+      "epochs_ran": 36,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/mf_s43/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "minilm",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.20991231501102448,
+      "val_MRR": 0.3152253031730652,
+      "best_epoch": 33,
+      "epochs_ran": 40,
+      "preprocessing": "none beyond frozen normalized MiniLM",
+      "source": "results/gradient/mf_s44/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "bert",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.16938309371471405,
+      "val_MRR": 0.24986161291599274,
+      "best_epoch": 18,
+      "epochs_ran": 28,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mf_bert_s42/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "bert",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.17214682698249817,
+      "val_MRR": 0.24882440268993378,
+      "best_epoch": 21,
+      "epochs_ran": 31,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mf_bert_s43/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "bert",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.16705454885959625,
+      "val_MRR": 0.24499472975730896,
+      "best_epoch": 25,
+      "epochs_ran": 35,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mf_bert_s44/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "roberta",
+      "seed": 42,
+      "hidden": 384,
+      "MRR": 0.18479523062705994,
+      "val_MRR": 0.2580743134021759,
+      "best_epoch": 35,
+      "epochs_ran": 40,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mf_roberta_s42/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "roberta",
+      "seed": 43,
+      "hidden": 384,
+      "MRR": 0.18562553822994232,
+      "val_MRR": 0.260897159576416,
+      "best_epoch": 28,
+      "epochs_ran": 38,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mf_roberta_s43/metrics.json"
+    },
+    {
+      "dataset": "mf",
+      "encoder": "roberta",
+      "seed": 44,
+      "hidden": 384,
+      "MRR": 0.18749575316905975,
+      "val_MRR": 0.25475093722343445,
+      "best_epoch": 31,
+      "epochs_ran": 40,
+      "preprocessing": "training-only centered leading-component removal",
+      "source": "results/encoder_trainonly/mf_roberta_s44/metrics.json"
+    }
+  ],
+  "aggregates": [
+    {
+      "dataset": "gc",
+      "encoder": "minilm",
+      "n": 3,
+      "test_mrr": 0.3854115903377533,
+      "test_sd_population": 0.0005364990402521633,
+      "val_mrr": 0.37416823705037433
+    },
+    {
+      "dataset": "gc",
+      "encoder": "bert",
+      "n": 3,
+      "test_mrr": 0.2868133783340454,
+      "test_sd_population": 0.0011680693783189865,
+      "val_mrr": 0.2749236623446147
+    },
+    {
+      "dataset": "gc",
+      "encoder": "roberta",
+      "n": 3,
+      "test_mrr": 0.3014552593231201,
+      "test_sd_population": 0.001477536771177427,
+      "val_mrr": 0.28610297044118244
+    },
+    {
+      "dataset": "mc",
+      "encoder": "minilm",
+      "n": 3,
+      "test_mrr": 0.22659488022327423,
+      "test_sd_population": 0.0007676900846388114,
+      "val_mrr": 0.31459443767865497
+    },
+    {
+      "dataset": "mc",
+      "encoder": "bert",
+      "n": 3,
+      "test_mrr": 0.17788096765677133,
+      "test_sd_population": 0.0017509799809838232,
+      "val_mrr": 0.2570892870426178
+    },
+    {
+      "dataset": "mc",
+      "encoder": "roberta",
+      "n": 3,
+      "test_mrr": 0.2098099241654078,
+      "test_sd_population": 0.0005139011941329108,
+      "val_mrr": 0.28412869572639465
+    },
+    {
+      "dataset": "mf",
+      "encoder": "minilm",
+      "n": 3,
+      "test_mrr": 0.2098270853360494,
+      "test_sd_population": 0.0006315076831520464,
+      "val_mrr": 0.31448912620544434
+    },
+    {
+      "dataset": "mf",
+      "encoder": "bert",
+      "n": 3,
+      "test_mrr": 0.16952815651893616,
+      "test_sd_population": 0.0020814428542276393,
+      "val_mrr": 0.24789358178774515
+    },
+    {
+      "dataset": "mf",
+      "encoder": "roberta",
+      "n": 3,
+      "test_mrr": 0.18597217400868735,
+      "test_sd_population": 0.0011294018394093725,
+      "val_mrr": 0.2579074700673421
+    }
+  ],
+  "frozen_main_reference": [
+    {
+      "dataset": "gc",
+      "test_mrr": 0.3861416478951772,
+      "test_sd_population": 0.0012514624210037638
+    },
+    {
+      "dataset": "mc",
+      "test_mrr": 0.22669938206672668,
+      "test_sd_population": 0.0016229937929877793
+    },
+    {
+      "dataset": "mf",
+      "test_mrr": 0.20932290454705557,
+      "test_sd_population": 0.0015955504170992224
+    }
+  ],
+  "old_diagnostic_boundary": "BERT/RoBERTa centering and component fit used all records; historical hidden768, not controlled encoder-only replacement",
+  "new_boundary": "18 fresh alternative runs: preprocessing statistics fit training rows only; fixed hidden384; nine same-device MiniLM gradient runs supply matched controls; main archived results unchanged",
+  "invariance_check": {
+    "heldout_counterfactual_does_not_change_fitted_statistics": true,
+    "training_outputs_bitwise_unchanged": true,
+    "finite": true
+  }
+}

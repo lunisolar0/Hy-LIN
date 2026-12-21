@@ -1,3 +1,4 @@
+# Historical simplified prototype. Accepted comparison: scripts/run_experiments.py --kind baselines
 """CBT-MF 近似（按原文：Content-Boosted + MF，文本相似度做先验平滑的矩阵分解）。
 实现：MiniLM 质心相似度做开发者先验 + bug/developer embedding 点积 + BPR，文本相似度正则。"""
 import sys, argparse

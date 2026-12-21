@@ -1,0 +1,27 @@
+{
+  "dataset": "mf",
+  "application_cache_absent_before_prepare": true,
+  "preprocessing_cache_path": "results/timing/cold_preprocessing/mf/attempt_1796261120453513317/graph.pt",
+  "cold_preprocessing_ms": 10376.351065933704,
+  "stages": [
+    {
+      "stage": "all_record_encoding_including_encoder_load",
+      "ms": 10107.444286346436
+    },
+    {
+      "stage": "knn",
+      "ms": 17.585910856723785
+    },
+    {
+      "stage": "knn",
+      "ms": 2.010103315114975
+    },
+    {
+      "stage": "knn",
+      "ms": 1.925501972436905
+    }
+  ],
+  "n_records": 24199,
+  "includes": "read/split; encoder load+all texts; train/val/test kNN; developer graph; serialization",
+  "excludes": "optimizer training"
+}

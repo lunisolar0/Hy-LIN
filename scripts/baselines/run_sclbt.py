@@ -1,3 +1,4 @@
+# Historical simplified prototype. Accepted comparison: scripts/run_experiments.py --kind baselines
 """SCL-BT 近似（按原文：Supervised Contrastive Learning for Bug Triage）。
 实现：MiniLM 文本 + 同负责人为正例的 SupCon 预训练一轮 + 线性分类头微调。"""
 import sys, argparse

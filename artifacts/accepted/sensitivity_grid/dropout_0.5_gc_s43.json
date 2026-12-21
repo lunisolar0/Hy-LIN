@@ -1,0 +1,1 @@
+{"axis": "dropout", "value": 0.5, "dataset": "gc", "seed": 43, "mrr": 0.3927387297153473, "source": "train"}

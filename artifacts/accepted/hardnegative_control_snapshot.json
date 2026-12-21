@@ -1,0 +1,659 @@
+{
+  "scope": "corrected exact pools; TF-IDF and frozen Hy-LIN contrasts verified before new TX promotion; final pipeline reruns all methods",
+  "data": {
+    "tables/rq2_hardneg.csv": [
+      {
+        "dataset": "gc",
+        "method": "tfidf_svm",
+        "HR1_M5": "0.4487",
+        "MRR_M5": "0.6229",
+        "HR1_M20": "0.3592",
+        "MRR_M20": "0.5014"
+      },
+      {
+        "dataset": "gc",
+        "method": "deeptriage",
+        "HR1_M5": "0.371",
+        "MRR_M5": "0.5744",
+        "HR1_M20": "0.2481",
+        "MRR_M20": "0.402"
+      },
+      {
+        "dataset": "gc",
+        "method": "triagerx",
+        "HR1_M5": "0.3483",
+        "MRR_M5": "0.5657",
+        "HR1_M20": "0.1763",
+        "MRR_M20": "0.3348"
+      },
+      {
+        "dataset": "gc",
+        "method": "lightgcn",
+        "HR1_M5": "0.2954",
+        "MRR_M5": "0.5069",
+        "HR1_M20": "0.1208",
+        "MRR_M20": "0.2641"
+      },
+      {
+        "dataset": "gc",
+        "method": "cbtmf",
+        "HR1_M5": "0.2179",
+        "MRR_M5": "0.4481",
+        "HR1_M20": "0.0691",
+        "MRR_M20": "0.2041"
+      },
+      {
+        "dataset": "gc",
+        "method": "sclbt",
+        "HR1_M5": "0.3784",
+        "MRR_M5": "0.5892",
+        "HR1_M20": "0.1467",
+        "MRR_M20": "0.3117"
+      },
+      {
+        "dataset": "gc",
+        "method": "hylin",
+        "HR1_M5": "0.3733",
+        "MRR_M5": "0.5581",
+        "HR1_M20": "0.312",
+        "MRR_M20": "0.4562"
+      },
+      {
+        "dataset": "mc",
+        "method": "tfidf_svm",
+        "HR1_M5": "0.3352",
+        "MRR_M5": "0.53",
+        "HR1_M20": "0.2447",
+        "MRR_M20": "0.3789"
+      },
+      {
+        "dataset": "mc",
+        "method": "deeptriage",
+        "HR1_M5": "0.3395",
+        "MRR_M5": "0.5458",
+        "HR1_M20": "0.1969",
+        "MRR_M20": "0.3493"
+      },
+      {
+        "dataset": "mc",
+        "method": "triagerx",
+        "HR1_M5": "0.3165",
+        "MRR_M5": "0.5319",
+        "HR1_M20": "0.1618",
+        "MRR_M20": "0.313"
+      },
+      {
+        "dataset": "mc",
+        "method": "lightgcn",
+        "HR1_M5": "0.3141",
+        "MRR_M5": "0.5194",
+        "HR1_M20": "0.1532",
+        "MRR_M20": "0.2897"
+      },
+      {
+        "dataset": "mc",
+        "method": "cbtmf",
+        "HR1_M5": "0.2077",
+        "MRR_M5": "0.4425",
+        "HR1_M20": "0.0711",
+        "MRR_M20": "0.2032"
+      },
+      {
+        "dataset": "mc",
+        "method": "sclbt",
+        "HR1_M5": "0.3553",
+        "MRR_M5": "0.5598",
+        "HR1_M20": "0.1475",
+        "MRR_M20": "0.3037"
+      },
+      {
+        "dataset": "mc",
+        "method": "hylin",
+        "HR1_M5": "0.2554",
+        "MRR_M5": "0.46",
+        "HR1_M20": "0.1784",
+        "MRR_M20": "0.3213"
+      },
+      {
+        "dataset": "mf",
+        "method": "tfidf_svm",
+        "HR1_M5": "0.2727",
+        "MRR_M5": "0.478",
+        "HR1_M20": "0.1879",
+        "MRR_M20": "0.3275"
+      },
+      {
+        "dataset": "mf",
+        "method": "deeptriage",
+        "HR1_M5": "0.311",
+        "MRR_M5": "0.5259",
+        "HR1_M20": "0.165",
+        "MRR_M20": "0.3241"
+      },
+      {
+        "dataset": "mf",
+        "method": "triagerx",
+        "HR1_M5": "0.3431",
+        "MRR_M5": "0.5585",
+        "HR1_M20": "0.1542",
+        "MRR_M20": "0.3246"
+      },
+      {
+        "dataset": "mf",
+        "method": "lightgcn",
+        "HR1_M5": "0.3686",
+        "MRR_M5": "0.563",
+        "HR1_M20": "0.1764",
+        "MRR_M20": "0.3301"
+      },
+      {
+        "dataset": "mf",
+        "method": "cbtmf",
+        "HR1_M5": "0.2092",
+        "MRR_M5": "0.4325",
+        "HR1_M20": "0.0845",
+        "MRR_M20": "0.2114"
+      },
+      {
+        "dataset": "mf",
+        "method": "sclbt",
+        "HR1_M5": "0.3692",
+        "MRR_M5": "0.5773",
+        "HR1_M20": "0.1386",
+        "MRR_M20": "0.3132"
+      },
+      {
+        "dataset": "mf",
+        "method": "hylin",
+        "HR1_M5": "0.2068",
+        "MRR_M5": "0.4185",
+        "HR1_M20": "0.1422",
+        "MRR_M20": "0.289"
+      }
+    ],
+    "tables/rq2_hardneg_collab.csv": [
+      {
+        "dataset": "gc",
+        "method": "tfidf_svm",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.4113",
+        "MRR_M5": "0.6054",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.3386",
+        "MRR_M20": "0.4859"
+      },
+      {
+        "dataset": "gc",
+        "method": "deeptriage",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.3184",
+        "MRR_M5": "0.53",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.2389",
+        "MRR_M20": "0.4025"
+      },
+      {
+        "dataset": "gc",
+        "method": "triagerx",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.2217",
+        "MRR_M5": "0.4451",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.1508",
+        "MRR_M20": "0.3048"
+      },
+      {
+        "dataset": "gc",
+        "method": "lightgcn",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.144",
+        "MRR_M5": "0.3871",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0578",
+        "MRR_M20": "0.1978"
+      },
+      {
+        "dataset": "gc",
+        "method": "cbtmf",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1593",
+        "MRR_M5": "0.4024",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0589",
+        "MRR_M20": "0.1929"
+      },
+      {
+        "dataset": "gc",
+        "method": "sclbt",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1387",
+        "MRR_M5": "0.3766",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0409",
+        "MRR_M20": "0.1869"
+      },
+      {
+        "dataset": "gc",
+        "method": "hylin",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.3227",
+        "MRR_M5": "0.5303",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.2746",
+        "MRR_M20": "0.4346"
+      },
+      {
+        "dataset": "mc",
+        "method": "tfidf_svm",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.2843",
+        "MRR_M5": "0.5151",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.2093",
+        "MRR_M20": "0.3584"
+      },
+      {
+        "dataset": "mc",
+        "method": "deeptriage",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.2168",
+        "MRR_M5": "0.4363",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.1538",
+        "MRR_M20": "0.3094"
+      },
+      {
+        "dataset": "mc",
+        "method": "triagerx",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1539",
+        "MRR_M5": "0.3731",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.1119",
+        "MRR_M20": "0.2567"
+      },
+      {
+        "dataset": "mc",
+        "method": "lightgcn",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.0899",
+        "MRR_M5": "0.3262",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0508",
+        "MRR_M20": "0.1849"
+      },
+      {
+        "dataset": "mc",
+        "method": "cbtmf",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1362",
+        "MRR_M5": "0.3834",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0499",
+        "MRR_M20": "0.1795"
+      },
+      {
+        "dataset": "mc",
+        "method": "sclbt",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.0796",
+        "MRR_M5": "0.3086",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0438",
+        "MRR_M20": "0.1789"
+      },
+      {
+        "dataset": "mc",
+        "method": "hylin",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1579",
+        "MRR_M5": "0.3758",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.135",
+        "MRR_M20": "0.2827"
+      },
+      {
+        "dataset": "mf",
+        "method": "tfidf_svm",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.2075",
+        "MRR_M5": "0.4474",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.1594",
+        "MRR_M20": "0.3104"
+      },
+      {
+        "dataset": "mf",
+        "method": "deeptriage",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1714",
+        "MRR_M5": "0.402",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.1187",
+        "MRR_M20": "0.2795"
+      },
+      {
+        "dataset": "mf",
+        "method": "triagerx",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1243",
+        "MRR_M5": "0.3566",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0876",
+        "MRR_M20": "0.2399"
+      },
+      {
+        "dataset": "mf",
+        "method": "lightgcn",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.0895",
+        "MRR_M5": "0.3426",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0525",
+        "MRR_M20": "0.205"
+      },
+      {
+        "dataset": "mf",
+        "method": "cbtmf",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1747",
+        "MRR_M5": "0.4103",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.0852",
+        "MRR_M20": "0.2101"
+      },
+      {
+        "dataset": "mf",
+        "method": "sclbt",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.0825",
+        "MRR_M5": "0.3157",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.043",
+        "MRR_M20": "0.1861"
+      },
+      {
+        "dataset": "mf",
+        "method": "hylin",
+        "candidate_count_M5": "6",
+        "HR1_M5": "0.1419",
+        "MRR_M5": "0.3697",
+        "candidate_count_M20": "21",
+        "HR1_M20": "0.1159",
+        "MRR_M20": "0.2703"
+      }
+    ],
+    "tables/round2_hardnegative_pool_audit.csv": [
+      {
+        "dataset": "gc",
+        "seed": "42",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.971799881083836",
+        "mean_zero_count_padding": "0.028200118916164103",
+        "fraction_queries_requiring_zero_count_padding": "0.015628981567994565",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "gc",
+        "seed": "42",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.897817038987514",
+        "mean_zero_count_padding": "6.1021829610124865",
+        "fraction_queries_requiring_zero_count_padding": "0.9747727851864435",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "gc",
+        "seed": "43",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.971799881083836",
+        "mean_zero_count_padding": "0.028200118916164103",
+        "fraction_queries_requiring_zero_count_padding": "0.015628981567994565",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "gc",
+        "seed": "43",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.897817038987514",
+        "mean_zero_count_padding": "6.1021829610124865",
+        "fraction_queries_requiring_zero_count_padding": "0.9747727851864435",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "gc",
+        "seed": "44",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.971799881083836",
+        "mean_zero_count_padding": "0.028200118916164103",
+        "fraction_queries_requiring_zero_count_padding": "0.015628981567994565",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "gc",
+        "seed": "44",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.897817038987514",
+        "mean_zero_count_padding": "6.1021829610124865",
+        "fraction_queries_requiring_zero_count_padding": "0.9747727851864435",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mc",
+        "seed": "42",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.987444482405193",
+        "mean_zero_count_padding": "0.01255551759480697",
+        "fraction_queries_requiring_zero_count_padding": "0.008199521694567818",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mc",
+        "seed": "42",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.494533652203621",
+        "mean_zero_count_padding": "6.505466347796379",
+        "fraction_queries_requiring_zero_count_padding": "0.9904338913563375",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mc",
+        "seed": "43",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.987444482405193",
+        "mean_zero_count_padding": "0.01255551759480697",
+        "fraction_queries_requiring_zero_count_padding": "0.008199521694567818",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mc",
+        "seed": "43",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.494533652203621",
+        "mean_zero_count_padding": "6.505466347796379",
+        "fraction_queries_requiring_zero_count_padding": "0.9904338913563375",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mc",
+        "seed": "44",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.987444482405193",
+        "mean_zero_count_padding": "0.01255551759480697",
+        "fraction_queries_requiring_zero_count_padding": "0.008199521694567818",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mc",
+        "seed": "44",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.494533652203621",
+        "mean_zero_count_padding": "6.505466347796379",
+        "fraction_queries_requiring_zero_count_padding": "0.9904338913563375",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mf",
+        "seed": "42",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.937995337995338",
+        "mean_zero_count_padding": "0.062004662004662",
+        "fraction_queries_requiring_zero_count_padding": "0.01724941724941725",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mf",
+        "seed": "42",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.231701631701632",
+        "mean_zero_count_padding": "6.768298368298368",
+        "fraction_queries_requiring_zero_count_padding": "0.9939393939393939",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mf",
+        "seed": "43",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.937995337995338",
+        "mean_zero_count_padding": "0.062004662004662",
+        "fraction_queries_requiring_zero_count_padding": "0.01724941724941725",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mf",
+        "seed": "43",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.231701631701632",
+        "mean_zero_count_padding": "6.768298368298368",
+        "fraction_queries_requiring_zero_count_padding": "0.9939393939393939",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mf",
+        "seed": "44",
+        "negative_count": "5",
+        "candidates_including_gold": "6",
+        "minimum_text_pool_candidates": "6",
+        "maximum_text_pool_candidates": "6",
+        "minimum_owner_pool_candidates": "6",
+        "maximum_owner_pool_candidates": "6",
+        "mean_positive_count_owner_negatives": "4.937995337995338",
+        "mean_zero_count_padding": "0.062004662004662",
+        "fraction_queries_requiring_zero_count_padding": "0.01724941724941725",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      },
+      {
+        "dataset": "mf",
+        "seed": "44",
+        "negative_count": "20",
+        "candidates_including_gold": "21",
+        "minimum_text_pool_candidates": "21",
+        "maximum_text_pool_candidates": "21",
+        "minimum_owner_pool_candidates": "21",
+        "maximum_owner_pool_candidates": "21",
+        "mean_positive_count_owner_negatives": "13.231701631701632",
+        "mean_zero_count_padding": "6.768298368298368",
+        "fraction_queries_requiring_zero_count_padding": "0.9939393939393939",
+        "query_conditioning": "both pools use frozen MiniLM query text; owner pool aggregates historical owners of text-neighbor reports",
+        "tie_rule": "candidate-ID for pool construction; fixed CPU RNG12345 for ranking ties"
+      }
+    ]
+  }
+}

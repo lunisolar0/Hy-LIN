@@ -1,0 +1,95 @@
+{
+  "recorded": 1796190671.799069,
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.6.0",
+    "sentence-transformers": "5.4.1",
+    "numpy": "2.1.2",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "gensim": "4.4.0",
+    "matplotlib": "3.10.9",
+    "networkx": "3.3",
+    "joblib": "1.5.3"
+  },
+  "frozen_model_cache_refs": [
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "cached_main_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 612,
+          "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 90868376,
+          "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+        },
+        {
+          "file": "1_Pooling/config.json",
+          "bytes": 190,
+          "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+        }
+      ]
+    },
+    {
+      "model": "microsoft/deberta-base",
+      "cached_main_revision": "0d1b43ccf21b5acd9f4e5f7b077fa698f05cf195",
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 474,
+          "sha256": "487ca0fd1f4904bd6a7f2697469adfe3a0e03a05d8e3bff99af6971f411c47c1"
+        },
+        {
+          "file": "bpe_encoder.bin",
+          "bytes": 3917897,
+          "sha256": "e7c6f9eecb461c01e09c00656ccf3e27944b9e74bfe29e51632b13d3cd9d6c8e"
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 558614189,
+          "sha256": "81ab61c5dc9111f81e528b7b3ae93997f4ae72ba531e60587835be894ab0ffe5"
+        }
+      ]
+    },
+    {
+      "model": "FacebookAI/roberta-base",
+      "cached_main_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 481,
+          "sha256": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9"
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 498818054,
+          "sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+        }
+      ]
+    },
+    {
+      "model": "bert-base-uncased",
+      "cached_main_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+      "files": [
+        {
+          "file": "config.json",
+          "bytes": 570,
+          "sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 440449768,
+          "sha256": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+        }
+      ]
+    }
+  ],
+  "gpu_hardware": "2 x NVIDIA GeForce RTX 4090 (24 GiB); driver 580.95.05",
+  "note": "local cached pretrained models, offline loading; record revision refs again at final verification",
+  "cpu": "Intel Xeon Platinum 8347C, 36 cores / 72 threads; scientific workers used 4 threads"
+}

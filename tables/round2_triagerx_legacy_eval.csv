@@ -1,0 +1,10 @@
+dataset,seed,provenance,eval_mode_mrr,primary_checkpoint_matched
+gc,42,original ranking checkpoint,0.18346798419952393,True
+gc,43,original ranking checkpoint,0.18509380519390106,True
+gc,44,original ranking checkpoint,0.1841646283864975,True
+mc,42,original ranking checkpoint,0.16057468950748444,True
+mc,43,original ranking checkpoint,0.15733380615711212,True
+mc,44,original ranking checkpoint,0.16273190081119537,True
+mf,42,separate original timing-session checkpoint; not identical published ranking weights,0.14856359362602234,False
+mf,43,primary checkpoint unavailable,,False
+mf,44,primary checkpoint unavailable,,False

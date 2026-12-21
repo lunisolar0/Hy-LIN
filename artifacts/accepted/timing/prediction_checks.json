@@ -1,0 +1,272 @@
+[
+  {
+    "dataset": "mf",
+    "seed": 42,
+    "cached_input_max_abs_score_error": 3.337860107421875e-06,
+    "full_test_ranking_restore": {
+      "n_queries": 2145,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 0.0,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      1531,
+      809,
+      271,
+      342
+    ],
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0756775736808777e-07
+  },
+  {
+    "dataset": "mf",
+    "seed": 43,
+    "cached_input_max_abs_score_error": 3.5017728805541992e-06,
+    "full_test_ranking_restore": {
+      "n_queries": 2145,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 0.0,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      1531,
+      809,
+      271,
+      342
+    ],
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0756775736808777e-07
+  },
+  {
+    "dataset": "mf",
+    "seed": 44,
+    "cached_input_max_abs_score_error": 4.291534423828125e-06,
+    "full_test_ranking_restore": {
+      "n_queries": 2145,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 0.0,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      1531,
+      809,
+      271,
+      342
+    ],
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0756775736808777e-07
+  },
+  {
+    "dataset": "gc",
+    "seed": 42,
+    "cached_input_max_abs_score_error": 6.318092346191406e-05,
+    "full_test_ranking_restore": {
+      "n_queries": 11773,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 0.0,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      8408,
+      4448,
+      1493,
+      1879
+    ],
+    "fresh_encoder_min_cosine": 0.9999999403953552,
+    "fresh_encoder_max_abs_error": 1.0803341865539551e-07
+  },
+  {
+    "dataset": "gc",
+    "seed": 43,
+    "cached_input_max_abs_score_error": 8.291006088256836e-05,
+    "full_test_ranking_restore": {
+      "n_queries": 11773,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 0.0,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      8408,
+      4448,
+      1493,
+      1879
+    ],
+    "fresh_encoder_min_cosine": 0.9999999403953552,
+    "fresh_encoder_max_abs_error": 1.0803341865539551e-07
+  },
+  {
+    "dataset": "gc",
+    "seed": 44,
+    "cached_input_max_abs_score_error": 7.170438766479492e-05,
+    "full_test_ranking_restore": {
+      "n_queries": 11773,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": -3.2782554626464844e-07,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      8408,
+      4448,
+      1493,
+      1879
+    ],
+    "fresh_encoder_min_cosine": 0.9999999403953552,
+    "fresh_encoder_max_abs_error": 1.0803341865539551e-07
+  },
+  {
+    "dataset": "mc",
+    "seed": 42,
+    "cached_input_max_abs_score_error": 0.0006111264228820801,
+    "full_test_ranking_restore": {
+      "n_queries": 11708,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 4.470348358154297e-08,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      8362,
+      4424,
+      1485,
+      1869
+    ],
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0244548320770264e-07
+  },
+  {
+    "dataset": "mc",
+    "seed": 43,
+    "cached_input_max_abs_score_error": 0.0006209611892700195,
+    "full_test_ranking_restore": {
+      "n_queries": 11708,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 0.0,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": false,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      8362,
+      4424,
+      1485,
+      1869
+    ],
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0244548320770264e-07
+  },
+  {
+    "dataset": "mc",
+    "seed": 44,
+    "cached_input_max_abs_score_error": 0.000591278076171875,
+    "full_test_ranking_restore": {
+      "n_queries": 11708,
+      "top1_agreement": 1.0,
+      "metric_deltas": {
+        "MRR": 1.6391277313232422e-07,
+        "HR@1": 0.0,
+        "HR@3": 0.0,
+        "HR@5": 0.0,
+        "HR@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "NDCG@10": 0.0
+      },
+      "four_query_logits_close_at_original_tolerance": true,
+      "logit_drift_disclosed": true,
+      "scope": "frozen weights and seed-specific graph; ranking-equivalent at reported precision; no bitwise logit claim"
+    },
+    "four_query_positions": [
+      8362,
+      4424,
+      1485,
+      1869
+    ],
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0244548320770264e-07
+  }
+]

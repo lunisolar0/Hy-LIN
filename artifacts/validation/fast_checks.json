@@ -1,0 +1,21 @@
+{
+  "python_files_parsed": 63,
+  "rebuilt_table_rows": {
+    "round2_main_numeric.csv": 21,
+    "round2_temporal.csv": 9,
+    "round2_encoder_runs.csv": 27,
+    "round2_encoder_aggregate.csv": 9
+  },
+  "triagerx_full30_validation_selected_runs": 9,
+  "finite_gradient_steps": 8446,
+  "exact_hardnegative_pool_audit_rows": 18,
+  "archived_diagnostic_cells": {
+    "gradient": 9,
+    "node2vec": 9,
+    "temporal_1.0": 9,
+    "temporal_2.0": 9,
+    "encoder_trainonly": 18
+  },
+  "scope": "Published provenance, checksums, table arithmetic, selection histories, finite gradient logs; no retraining",
+  "passed": true
+}

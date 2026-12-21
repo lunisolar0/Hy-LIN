@@ -1,0 +1,13 @@
+{
+  "done_at": "2026-10-21 12:06:54",
+  "n": 7,
+  "cells": [
+    "cbtmf_mc_s42",
+    "cbtmf_mf_s42",
+    "lightgcn_mf_s42",
+    "sclbt_gc_s42",
+    "sclbt_mc_s42",
+    "tfidf_svm_mc_s42",
+    "tfidf_svm_mf_s42"
+  ]
+}

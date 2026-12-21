@@ -39,12 +39,10 @@ def chronological_split(
     val_ratio: float = 0.1,
     test_ratio: float = 0.1,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """时序切分：按记录在交付文件中的先后顺序做位置切分。
+    """Contiguous 80/10/10 split in delivered file order (legacy API name).
 
-    对齐前人（TriagerX / SCL-BT / CBT-MF）在 DeepTriage benchmark 上的
-    chronological split 口径——benchmark 按报告时间（bug id 单调）交付，
-    故交付顺序即时间顺序：前 80% 训练、中 10% 验证、后 10% 测试。
-    不分层、不补齐：新开发者可能只出现在验证/测试里，这正是要暴露的冷启动。
+    Reliable timestamps and linkable tracker IDs are unavailable. File order is
+    not verified chronology. Training-unseen owners are filtered by the caller.
     """
     idx = np.arange(n_records, dtype=np.int64)
     n_test = int(round(n_records * test_ratio))
@@ -58,12 +56,10 @@ def build_chronological_split(
     val_ratio: float = 0.1,
     test_ratio: float = 0.1,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
-    """时序切分并把候选开发者限定为训练集出现过的负责人。
+    """Apply the file-order split and retain only training-seen owner accounts.
 
-    返回 (owners_new, train_idx, val_idx, test_idx)。owners_new 把负责人重映射到
-    0..n_dev-1，只在训练集出现的负责人才有编号；只出现在验证/测试里的负责人
-    （冷启动）对应记录被丢弃，保证候选集与训练集一致——这正是前人“活跃开发者”
-    过滤的等价做法，也让各方法输出维度对齐。
+    Return reindexed owners and train/validation/test indices. Training-unseen
+    owners have ID -1 and their held-out records are excluded from evaluation.
     """
     idx = np.arange(len(owners), dtype=np.int64)
     tr, va, te = chronological_split(len(owners), val_ratio, test_ratio)
@@ -95,7 +91,24 @@ def _topk_knn(src: torch.Tensor, dst: torch.Tensor, k: int, exclude_self: bool) 
     return idx_out
 
 
-def _encode_texts(texts: list[str], device: torch.device, encoder_key: str) -> np.ndarray:
+def fit_training_component(raw, train_idx, device):
+    """Fit mean and exact leading PC on training rows; transform all rows.
+
+    Same float64 covariance eigendecomposition as the accepted encoder audit.
+    """
+    x = torch.as_tensor(raw, dtype=torch.float64, device=device)
+    fit = x[torch.as_tensor(train_idx, device=device)]
+    mean = fit.mean(dim=0, keepdim=True)
+    fit = fit - mean
+    covariance = (fit.T @ fit / max(1, len(fit) - 1)).cpu()
+    _, vectors = torch.linalg.eigh(covariance)
+    pc = vectors[:, -1:].to(device)
+    centered = x - mean
+    transformed = F.normalize(centered - (centered @ pc) @ pc.T, dim=-1)
+    return transformed.float().cpu().numpy(), mean.cpu(), pc.cpu()
+
+
+def _encode_texts(texts: list[str], device: torch.device, encoder_key: str, train_idx=None) -> np.ndarray:
     spec = ENCODERS[encoder_key]
     if spec["kind"] == "st":
         from sentence_transformers import SentenceTransformer
@@ -112,14 +125,16 @@ def _encode_texts(texts: list[str], device: torch.device, encoder_key: str) -> n
         del encoder
     else:
         emb = _encode_hf(texts, device, spec["name"], spec["batch"])
-        emb = _remove_top_component(emb, device)
+        if train_idx is None:
+            raise ValueError('BERT/RoBERTa preprocessing requires training indices')
+        emb, _, _ = fit_training_component(emb, train_idx, device)
     if device.type == "cuda":
         torch.cuda.empty_cache()
     return np.asarray(emb, dtype=np.float32)
 
 
 def _remove_top_component(emb: np.ndarray, device: torch.device) -> np.ndarray:
-    """原始 BERT / RoBERTa 向量方向很集中，去掉第一主成分后近邻才分得开。"""
+    """Historical all-row PCA helper; accepted diagnostics use fit_training_component."""
     matrix = torch.from_numpy(np.asarray(emb, dtype=np.float32)).to(device)
     matrix = matrix - matrix.mean(dim=0, keepdim=True)
     _, _, components = torch.pca_lowrank(matrix, q=1)
@@ -214,7 +229,7 @@ def prepare(
     if dev_graph not in {"centroid", "overlap"}:
         raise ValueError(f"未知同质图 {dev_graph}")
     if split != "chronological":
-        raise ValueError(f"本项目只支持时序位置切分，收到 {split!r}；随机分层已作废（实验设置 §1.4）")
+        raise ValueError(f"本项目只支持文件顺序位置切分，收到 {split!r}；随机分层已作废（实验设置 §1.4）")
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     signature = {
         "data": str(data_path.resolve()),
@@ -227,7 +242,7 @@ def prepare(
         "split": split,
         "val_ratio": val_ratio,
         "test_ratio": test_ratio,
-        "version": 3,
+        "version": 3 if encoder_key == "minilm" else 4,
     }
     if cache_path.exists():
         cached = torch.load(cache_path, map_location="cpu", weights_only=False)
@@ -249,24 +264,39 @@ def prepare(
         n_drop = len(dev_names_all) - n_dev
         dev_names = [dev_names_all[d] for d in np.unique(owners_all[train_idx])]
         print(
-            f"时序切分 80/10/10：train/val/test = {len(train_idx)}/{len(val_idx)}/{len(test_idx)}，"
+            f"文件顺序切分 80/10/10：train/val/test = {len(train_idx)}/{len(val_idx)}/{len(test_idx)}，"
             f"候选负责人 {n_dev}（丢弃冷启动负责人 {n_drop} 个）"
         )
     emb_cache = cache_path.parent / f"emb_{data_path.stem}_{encoder_key}.pt"
     emb_signature = {"data": signature["data"], "mtime": signature["mtime"], "encoder": encoder_key, "version": 2}
+    preprocessing = None
+    if encoder_key != "minilm":
+        emb_signature.update(version=4, val_ratio=val_ratio, test_ratio=test_ratio,
+                             fit_scope="training-only exact covariance")
     if emb_cache.exists():
         emb_payload = torch.load(emb_cache, map_location="cpu", weights_only=False)
         if emb_payload.get("signature") == emb_signature:
             print(f"使用文本缓存 {emb_cache}")
             emb = emb_payload["emb"]
+            preprocessing = emb_payload.get("preprocessing")
         else:
             emb = None
     else:
         emb = None
     if emb is None:
         print(f"编码文本：{len(texts)} 条，编码器 {encoder_key}")
-        emb = torch.from_numpy(_encode_texts(texts, device, encoder_key))
-        torch.save({"signature": emb_signature, "emb": emb}, emb_cache)
+        if encoder_key == "minilm":
+            emb = torch.from_numpy(_encode_texts(texts, device, encoder_key))
+        else:
+            spec = ENCODERS[encoder_key]
+            raw = _encode_hf(texts, device, spec["name"], spec["batch"])
+            transformed, mean, pc = fit_training_component(raw, train_idx, device)
+            emb = torch.from_numpy(transformed)
+            preprocessing = {"scope": "training-only centering and leading-component fit",
+                             "fitted_rows": len(train_idx), "mean": mean,
+                             "leading_component": pc, "fit_indices": train_idx,
+                             "exact_covariance_eigendecomposition": True}
+        torch.save({"signature": emb_signature, "emb": emb, "preprocessing": preprocessing}, emb_cache)
         print(f"文本缓存已写入 {emb_cache}")
     train_emb = F.normalize(emb[train_idx], dim=-1).to(device)
     print("构建缺陷阀门候选与开发者同质图")
@@ -300,6 +330,8 @@ def prepare(
         "dev_w": dev_w,
         "train_counts": counts.cpu(),
     }
+    if preprocessing is not None:
+        payload["preprocessing"] = preprocessing
     torch.save(payload, cache_path)
     print(f"缓存已写入 {cache_path}")
     return payload

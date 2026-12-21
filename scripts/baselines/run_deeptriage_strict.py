@@ -91,26 +91,18 @@ def clean_text(s: str) -> str:
 
 
 def load_d1_corpus(dataset, root):
-    """原文 D1 语料 = originalDATA dump 全量（原文 §4.3）。
+    """Load the auxiliary DeepTriage text used in the accepted experiments.
 
-    原文规定：未分派/未解决的缺陷（约占 70%）全部用于表示学习，
-    分类器只在其余"已修复且有有效 owner"的缺陷上训练与测试，
-    且特征模型的训练语料与分类器语料**互不重叠**。
-
-    本工程 originalDATA dump 与 processed 固定集的 id 交集为 0，
-    且记录数与原文 Table 1 的特征学习集逐条吻合
-    （MF 138,093 完全一致；MC 186,173 完全一致；
-      processed MF 24,199 vs 原文 24,214），
-    即 dump 本身已是原文口径的 D1。
-
-    此前实现额外加了一层"必须无 owner"的过滤，白丢掉
-    MC 83,066 条(35%)、GC 45,459 条(28%)、MF 20,362 条(15%)，
-    反而削弱了原文"利用那 70% 未分派缺陷"这一核心贡献。已修正。
+    Its timestamps and tracker identities cannot establish independence from
+    classifier records. The normalized-text overlap audit and sensitivity masks
+    are published in artifacts/accepted/auxiliary_sensitivity/.
+    The release asset supplies exact cleaned d1_paper_<dataset>.json inputs.
     """
     import json
     cache = root / "results" / f"d1_paper_{dataset}.json"
     if cache.exists():
         return json.load(open(cache, encoding="utf-8"))
+    cache.parent.mkdir(parents=True, exist_ok=True)
     raw = open(root / "data" / "originalDATA" / dataset / f"{dataset}.json",
                encoding="utf-8", errors="replace").read()
     raw = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", " ", raw)

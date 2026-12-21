@@ -1,0 +1,767 @@
+{
+  "hylin-accepted-auxiliary-text.zip": {
+    "bytes": 129719392,
+    "sha256": "3ca7a0317a9f8da085b1e2c5fd8ede3704acdf2b244478763d779a90c70b110c",
+    "entries": [
+      {
+        "path": "results/d1_paper_gc.json",
+        "bytes": 121030279,
+        "crc32": "8659e3ff"
+      },
+      {
+        "path": "results/d1_paper_mc.json",
+        "bytes": 130279365,
+        "crc32": "8dcc5a15"
+      },
+      {
+        "path": "results/d1_paper_mf.json",
+        "bytes": 102177887,
+        "crc32": "a10ad754"
+      }
+    ]
+  },
+  "hylin-accepted-checkpoints.zip": {
+    "bytes": 114009527,
+    "sha256": "382e550b1edf3cd01b3ed25a6b3da28e86cd23a33a3c9a3c9b0a51b5098bebf4",
+    "entries": [
+      {
+        "path": "results/hylin_runs/gc_s42/best.pt",
+        "bytes": 14348497,
+        "crc32": "c876eff8"
+      },
+      {
+        "path": "results/hylin_runs/gc_s43/best.pt",
+        "bytes": 14348497,
+        "crc32": "03209554"
+      },
+      {
+        "path": "results/hylin_runs/gc_s44/best.pt",
+        "bytes": 14348497,
+        "crc32": "def612b8"
+      },
+      {
+        "path": "results/hylin_runs/mc_s42/best.pt",
+        "bytes": 14065873,
+        "crc32": "c6cc5b93"
+      },
+      {
+        "path": "results/hylin_runs/mc_s43/best.pt",
+        "bytes": 14065873,
+        "crc32": "e20e6e9c"
+      },
+      {
+        "path": "results/hylin_runs/mc_s44/best.pt",
+        "bytes": 14065873,
+        "crc32": "5a8266ed"
+      },
+      {
+        "path": "results/hylin_runs/mf_s42/best.pt",
+        "bytes": 12423889,
+        "crc32": "d903e050"
+      },
+      {
+        "path": "results/hylin_runs/mf_s43/best.pt",
+        "bytes": 12423889,
+        "crc32": "6b24da03"
+      },
+      {
+        "path": "results/hylin_runs/mf_s44/best.pt",
+        "bytes": 12423889,
+        "crc32": "64cb1c6a"
+      }
+    ]
+  },
+  "hylin-accepted-scores-gc.zip": {
+    "bytes": 1821998370,
+    "sha256": "b8e775d8113e58b14c8b9c7351076360d1fb08f88fea9fd4e5a5ff281bbacc2d",
+    "entries": [
+      {
+        "path": "results/baselines/gc/seed42/cbtmf_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/cbtmf_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "c40c8869"
+      },
+      {
+        "path": "results/baselines/gc/seed42/deeptriage_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/deeptriage_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "7d2ab5e6"
+      },
+      {
+        "path": "results/baselines/gc/seed42/hylin_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/hylin_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "d4a5816c"
+      },
+      {
+        "path": "results/baselines/gc/seed42/hylin_train_counts.npy",
+        "bytes": 9800,
+        "crc32": "39178d13"
+      },
+      {
+        "path": "results/baselines/gc/seed42/lightgcn_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/lightgcn_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "b329cb5e"
+      },
+      {
+        "path": "results/baselines/gc/seed42/sclbt_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/sclbt_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "8a787322"
+      },
+      {
+        "path": "results/baselines/gc/seed42/tfidf_svm_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/tfidf_svm_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "7fcf767f"
+      },
+      {
+        "path": "results/baselines/gc/seed42/triagerx_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed42/triagerx_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "40360c75"
+      },
+      {
+        "path": "results/baselines/gc/seed43/cbtmf_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/cbtmf_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "bf4062a2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/deeptriage_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/deeptriage_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "7741a3ce"
+      },
+      {
+        "path": "results/baselines/gc/seed43/hylin_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/hylin_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "33c0a0a5"
+      },
+      {
+        "path": "results/baselines/gc/seed43/hylin_train_counts.npy",
+        "bytes": 9800,
+        "crc32": "39178d13"
+      },
+      {
+        "path": "results/baselines/gc/seed43/lightgcn_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/lightgcn_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "dd4c893c"
+      },
+      {
+        "path": "results/baselines/gc/seed43/sclbt_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/sclbt_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "1e4226dc"
+      },
+      {
+        "path": "results/baselines/gc/seed43/tfidf_svm_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/tfidf_svm_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "7fcf767f"
+      },
+      {
+        "path": "results/baselines/gc/seed43/triagerx_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed43/triagerx_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "02706f4e"
+      },
+      {
+        "path": "results/baselines/gc/seed44/cbtmf_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/cbtmf_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "513f1e19"
+      },
+      {
+        "path": "results/baselines/gc/seed44/deeptriage_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/deeptriage_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "c63e3c9f"
+      },
+      {
+        "path": "results/baselines/gc/seed44/hylin_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/hylin_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "dc7202c1"
+      },
+      {
+        "path": "results/baselines/gc/seed44/hylin_train_counts.npy",
+        "bytes": 9800,
+        "crc32": "39178d13"
+      },
+      {
+        "path": "results/baselines/gc/seed44/lightgcn_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/lightgcn_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "ad737bed"
+      },
+      {
+        "path": "results/baselines/gc/seed44/sclbt_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/sclbt_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "66335ead"
+      },
+      {
+        "path": "results/baselines/gc/seed44/tfidf_svm_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/tfidf_svm_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "7fcf767f"
+      },
+      {
+        "path": "results/baselines/gc/seed44/triagerx_test_labels.npy",
+        "bytes": 94312,
+        "crc32": "4f0973b2"
+      },
+      {
+        "path": "results/baselines/gc/seed44/triagerx_test_scores.npy",
+        "bytes": 113868584,
+        "crc32": "2bfc0cca"
+      }
+    ]
+  },
+  "hylin-accepted-scores-mc.zip": {
+    "bytes": 1657555319,
+    "sha256": "60e35b8d59a2bfd1bfe080b0911f8c538516f4e1ea4ea3748de5f641935f18a0",
+    "entries": [
+      {
+        "path": "results/baselines/mc/seed42/cbtmf_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/cbtmf_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "db04664f"
+      },
+      {
+        "path": "results/baselines/mc/seed42/deeptriage_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/deeptriage_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "0a78f4f8"
+      },
+      {
+        "path": "results/baselines/mc/seed42/hylin_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/hylin_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "c44063e2"
+      },
+      {
+        "path": "results/baselines/mc/seed42/hylin_train_counts.npy",
+        "bytes": 9064,
+        "crc32": "e61bf7ed"
+      },
+      {
+        "path": "results/baselines/mc/seed42/lightgcn_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/lightgcn_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "8c28d3e6"
+      },
+      {
+        "path": "results/baselines/mc/seed42/sclbt_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/sclbt_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "27e318b3"
+      },
+      {
+        "path": "results/baselines/mc/seed42/tfidf_svm_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/tfidf_svm_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "f77ece84"
+      },
+      {
+        "path": "results/baselines/mc/seed42/triagerx_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed42/triagerx_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "204ba4b9"
+      },
+      {
+        "path": "results/baselines/mc/seed43/cbtmf_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/cbtmf_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "0a421de9"
+      },
+      {
+        "path": "results/baselines/mc/seed43/deeptriage_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/deeptriage_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "77da5e81"
+      },
+      {
+        "path": "results/baselines/mc/seed43/hylin_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/hylin_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "69f71ef9"
+      },
+      {
+        "path": "results/baselines/mc/seed43/hylin_train_counts.npy",
+        "bytes": 9064,
+        "crc32": "e61bf7ed"
+      },
+      {
+        "path": "results/baselines/mc/seed43/lightgcn_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/lightgcn_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "8758e7e9"
+      },
+      {
+        "path": "results/baselines/mc/seed43/sclbt_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/sclbt_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "f1a9579f"
+      },
+      {
+        "path": "results/baselines/mc/seed43/tfidf_svm_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/tfidf_svm_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "3ca45165"
+      },
+      {
+        "path": "results/baselines/mc/seed43/triagerx_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed43/triagerx_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "781d34c2"
+      },
+      {
+        "path": "results/baselines/mc/seed44/cbtmf_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/cbtmf_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "2a045e84"
+      },
+      {
+        "path": "results/baselines/mc/seed44/deeptriage_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/deeptriage_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "b1233325"
+      },
+      {
+        "path": "results/baselines/mc/seed44/hylin_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/hylin_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "9f9bd1b9"
+      },
+      {
+        "path": "results/baselines/mc/seed44/hylin_train_counts.npy",
+        "bytes": 9064,
+        "crc32": "e61bf7ed"
+      },
+      {
+        "path": "results/baselines/mc/seed44/lightgcn_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/lightgcn_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "5a3f7327"
+      },
+      {
+        "path": "results/baselines/mc/seed44/sclbt_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/sclbt_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "1869927e"
+      },
+      {
+        "path": "results/baselines/mc/seed44/tfidf_svm_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/tfidf_svm_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "3ca45165"
+      },
+      {
+        "path": "results/baselines/mc/seed44/triagerx_test_labels.npy",
+        "bytes": 93792,
+        "crc32": "dfcf5519"
+      },
+      {
+        "path": "results/baselines/mc/seed44/triagerx_test_scores.npy",
+        "bytes": 104622816,
+        "crc32": "a05e897c"
+      }
+    ]
+  },
+  "hylin-accepted-scores-mf.zip": {
+    "bytes": 156987121,
+    "sha256": "b2510491045596697b1c8fdb7d4b1eadd673c9511a0df0b5466845b7c4982c4a",
+    "entries": [
+      {
+        "path": "results/baselines/mf/seed42/cbtmf_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/cbtmf_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "416ec5dc"
+      },
+      {
+        "path": "results/baselines/mf/seed42/deeptriage_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/deeptriage_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "6ffc9ca6"
+      },
+      {
+        "path": "results/baselines/mf/seed42/hylin_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/hylin_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "40e2e387"
+      },
+      {
+        "path": "results/baselines/mf/seed42/hylin_train_counts.npy",
+        "bytes": 4788,
+        "crc32": "5c727475"
+      },
+      {
+        "path": "results/baselines/mf/seed42/lightgcn_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/lightgcn_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "0adfafee"
+      },
+      {
+        "path": "results/baselines/mf/seed42/sclbt_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/sclbt_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "4c3d7b77"
+      },
+      {
+        "path": "results/baselines/mf/seed42/tfidf_svm_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/tfidf_svm_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "3d3fe708"
+      },
+      {
+        "path": "results/baselines/mf/seed42/triagerx_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed42/triagerx_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "b6a6c869"
+      },
+      {
+        "path": "results/baselines/mf/seed43/cbtmf_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/cbtmf_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "b4672a9d"
+      },
+      {
+        "path": "results/baselines/mf/seed43/deeptriage_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/deeptriage_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "8215b242"
+      },
+      {
+        "path": "results/baselines/mf/seed43/hylin_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/hylin_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "33ad3466"
+      },
+      {
+        "path": "results/baselines/mf/seed43/hylin_train_counts.npy",
+        "bytes": 4788,
+        "crc32": "5c727475"
+      },
+      {
+        "path": "results/baselines/mf/seed43/lightgcn_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/lightgcn_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "4372c909"
+      },
+      {
+        "path": "results/baselines/mf/seed43/sclbt_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/sclbt_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "48df2c58"
+      },
+      {
+        "path": "results/baselines/mf/seed43/tfidf_svm_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/tfidf_svm_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "8d280b09"
+      },
+      {
+        "path": "results/baselines/mf/seed43/triagerx_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed43/triagerx_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "666c800d"
+      },
+      {
+        "path": "results/baselines/mf/seed44/cbtmf_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/cbtmf_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "2af21147"
+      },
+      {
+        "path": "results/baselines/mf/seed44/deeptriage_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/deeptriage_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "f52946c2"
+      },
+      {
+        "path": "results/baselines/mf/seed44/hylin_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/hylin_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "1eabed5a"
+      },
+      {
+        "path": "results/baselines/mf/seed44/hylin_train_counts.npy",
+        "bytes": 4788,
+        "crc32": "5c727475"
+      },
+      {
+        "path": "results/baselines/mf/seed44/lightgcn_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/lightgcn_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "264400a7"
+      },
+      {
+        "path": "results/baselines/mf/seed44/sclbt_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/sclbt_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "6f836dad"
+      },
+      {
+        "path": "results/baselines/mf/seed44/tfidf_svm_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/tfidf_svm_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "cf19dd05"
+      },
+      {
+        "path": "results/baselines/mf/seed44/triagerx_test_labels.npy",
+        "bytes": 17288,
+        "crc32": "5d5134dd"
+      },
+      {
+        "path": "results/baselines/mf/seed44/triagerx_test_scores.npy",
+        "bytes": 9995828,
+        "crc32": "074fa427"
+      }
+    ]
+  }
+}

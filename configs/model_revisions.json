@@ -1,0 +1,6 @@
+{
+  "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "microsoft/deberta-base": "0d1b43ccf21b5acd9f4e5f7b077fa698f05cf195",
+  "FacebookAI/roberta-base": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "bert-base-uncased": "86b5e0934494bd15c9632b12f734a8a67f723594"
+}

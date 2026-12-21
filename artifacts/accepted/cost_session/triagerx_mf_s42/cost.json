@@ -1,0 +1,51 @@
+{
+  "method": "triagerx",
+  "dataset": "mf",
+  "seed": 42,
+  "n_dev": 1165,
+  "test": {
+    "MRR": 0.12210045754909515,
+    "n": 2145,
+    "HR@1": 0.06200466305017471,
+    "NDCG@1": 0.06200466305017471,
+    "HR@3": 0.11421911418437958,
+    "NDCG@3": 0.09183529764413834,
+    "HR@5": 0.16037295758724213,
+    "NDCG@5": 0.110691137611866,
+    "HR@10": 0.2405594438314438,
+    "NDCG@10": 0.13624276220798492
+  },
+  "extra": {
+    "strict": true,
+    "plms": [
+      "deberta-base",
+      "roberta-base"
+    ],
+    "kpft": true,
+    "ranker": "CBR-only-per-RQ2",
+    "preproc": "paper-clean-keep-short",
+    "ibr": "not-applicable-no-interaction-data"
+  },
+  "cost": {
+    "wall_s": 230.07942652702332,
+    "device_tag": "R",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "machine": "RTX4090",
+    "params": -1,
+    "gpu_peak_mib": 2655.1,
+    "rss_peak_gb": 14.86,
+    "measured_in": "cost_session"
+  },
+  "val": {
+    "MRR": 0.17426349222660065,
+    "n": 2233,
+    "HR@1": 0.09493954479694366,
+    "NDCG@1": 0.09493954479694366,
+    "HR@3": 0.181370347738266,
+    "NDCG@3": 0.14478060603141785,
+    "HR@5": 0.23824451863765717,
+    "NDCG@5": 0.16811706125736237,
+    "HR@10": 0.33900582790374756,
+    "NDCG@10": 0.20056843757629395
+  }
+}

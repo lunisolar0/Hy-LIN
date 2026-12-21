@@ -1,0 +1,403 @@
+{
+  "dataset": "mf",
+  "seed": 42,
+  "k": 3,
+  "counts_source": "训练集口径：hylin_train_counts.npy",
+  "pre_registered": {
+    "H0": "Hy-LIN 的推荐分布与金标签分布同样偏斜，低频占比不更高",
+    "falsify_if": "Hy-LIN 低频占比 ≤ 随机对照的低频占比",
+    "M2_falsify_if": "容量仿真下 Hy-LIN 的工作量基尼不显著低于随机对照"
+  },
+  "methods": {
+    "cbtmf": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.5928515928515928,
+          "mid": 0.046153846153846156,
+          "high": 0.360994560994561
+        },
+        "gini_recommended": 0.9896775613513811,
+        "entropy": 0.6316187576985913,
+        "unique_devs_covered": 76,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 424,
+          "gini_workload": 0.38576347829566715,
+          "zero_work_share": 0.36394849785407724,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 200.6018648018648,
+          "assign_rank_median": 156.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 910,
+          "gini_workload": 0.8146014786358134,
+          "zero_work_share": 0.7811158798283262,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    },
+    "deeptriage": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.0017094017094017094,
+          "mid": 0.014918414918414918,
+          "high": 0.9833721833721834
+        },
+        "gini_recommended": 0.9599066265160686,
+        "entropy": 0.805944705734307,
+        "unique_devs_covered": 169,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 367,
+          "gini_workload": 0.3815256560320938,
+          "zero_work_share": 0.3150214592274678,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 51.19114219114219,
+          "assign_rank_median": 38.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 841,
+          "gini_workload": 0.8068229338615606,
+          "zero_work_share": 0.7218884120171674,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    },
+    "hylin": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.037296037296037296,
+          "mid": 0.05097125097125097,
+          "high": 0.9117327117327118
+        },
+        "gini_recommended": 0.9338282127981699,
+        "entropy": 0.7749840827459232,
+        "unique_devs_covered": 356,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 325,
+          "gini_workload": 0.3753726102223956,
+          "zero_work_share": 0.27896995708154504,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 18.579020979020978,
+          "assign_rank_median": 14.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 726,
+          "gini_workload": 0.783572136018488,
+          "zero_work_share": 0.623175965665236,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    },
+    "lightgcn": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.0,
+          "mid": 0.0,
+          "high": 1.0
+        },
+        "gini_recommended": 0.9974248927038627,
+        "entropy": 0.9999999999999998,
+        "unique_devs_covered": 3,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 450,
+          "gini_workload": 0.38626609442060084,
+          "zero_work_share": 0.38626609442060084,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 358.0,
+          "assign_rank_median": 358.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 950,
+          "gini_workload": 0.8158788278959953,
+          "zero_work_share": 0.8154506437768241,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    },
+    "sclbt": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.0,
+          "mid": 0.0,
+          "high": 1.0
+        },
+        "gini_recommended": 0.9974248927038627,
+        "entropy": 0.9999999999999998,
+        "unique_devs_covered": 3,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 447,
+          "gini_workload": 0.3862604920115649,
+          "zero_work_share": 0.38369098712446353,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 353.66993006993005,
+          "assign_rank_median": 352.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 949,
+          "gini_workload": 0.8158780275518474,
+          "zero_work_share": 0.8145922746781116,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    },
+    "tfidf_svm": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.021134421134421134,
+          "mid": 0.04755244755244755,
+          "high": 0.9313131313131313
+        },
+        "gini_recommended": 0.9425903805302946,
+        "entropy": 0.7600757693250705,
+        "unique_devs_covered": 335,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 250,
+          "gini_workload": 0.35713356743399666,
+          "zero_work_share": 0.2145922746781116,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 8.477389277389278,
+          "assign_rank_median": 8.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 650,
+          "gini_workload": 0.7608079474173896,
+          "zero_work_share": 0.5579399141630901,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    },
+    "triagerx": {
+      "M1": {
+        "share_by_band": {
+          "low": 0.0,
+          "mid": 0.0,
+          "high": 1.0
+        },
+        "gini_recommended": 0.9777289567847508,
+        "entropy": 0.803275939888473,
+        "unique_devs_covered": 82,
+        "n_devs": 1165
+      },
+      "M2": {
+        "1": {
+          "makespan": 1,
+          "mean_load": 1.0,
+          "zero_work_devs": 0,
+          "gini_workload": 0.0,
+          "zero_work_share": 0.0,
+          "assigned": 1165,
+          "capacity": 1
+        },
+        "3": {
+          "makespan": 3,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 386,
+          "gini_workload": 0.38338405514371177,
+          "zero_work_share": 0.3313304721030043,
+          "assigned": 2145,
+          "capacity": 3,
+          "assign_rank_mean": 166.36643356643356,
+          "assign_rank_median": 158.0
+        },
+        "10": {
+          "makespan": 10,
+          "mean_load": 1.8412017167381973,
+          "zero_work_devs": 895,
+          "gini_workload": 0.8131192412737477,
+          "zero_work_share": 0.7682403433476395,
+          "assigned": 2145,
+          "capacity": 10
+        }
+      }
+    }
+  },
+  "neg_control_source": "hylin",
+  "random_control": {
+    "M1": {
+      "share_by_band": {
+        "low": 0.712043512043512,
+        "mid": 0.1637917637917638,
+        "high": 0.12416472416472417
+      },
+      "gini_recommended": 0.23357590430551806,
+      "entropy": 0.9874031503833449,
+      "unique_devs_covered": 1162,
+      "n_devs": 1165
+    },
+    "M1_by_method": {
+      "cbtmf": {
+        "low": 0.7075369075369076,
+        "mid": 0.1651903651903652,
+        "high": 0.12727272727272726
+      },
+      "deeptriage": {
+        "low": 0.7173271173271173,
+        "mid": 0.15757575757575756,
+        "high": 0.1250971250971251
+      },
+      "hylin": {
+        "low": 0.712043512043512,
+        "mid": 0.1637917637917638,
+        "high": 0.12416472416472417
+      },
+      "lightgcn": {
+        "low": 0.7176379176379176,
+        "mid": 0.1627039627039627,
+        "high": 0.11965811965811966
+      },
+      "sclbt": {
+        "low": 0.7181041181041181,
+        "mid": 0.16021756021756023,
+        "high": 0.12167832167832168
+      },
+      "tfidf_svm": {
+        "low": 0.7106449106449106,
+        "mid": 0.16456876456876457,
+        "high": 0.12478632478632479
+      },
+      "triagerx": {
+        "low": 0.7123543123543123,
+        "mid": 0.15975135975135976,
+        "high": 0.1278943278943279
+      }
+    },
+    "M2": {
+      "1": {
+        "makespan": 1,
+        "mean_load": 1.0,
+        "zero_work_devs": 0,
+        "gini_workload": 0.0,
+        "zero_work_share": 0.0,
+        "assigned": 1165,
+        "capacity": 1
+      },
+      "3": {
+        "makespan": 3,
+        "mean_load": 1.8412017167381973,
+        "zero_work_devs": 132,
+        "gini_workload": 0.30633732504977135,
+        "zero_work_share": 0.11330472103004292,
+        "assigned": 2145,
+        "capacity": 3,
+        "assign_rank_mean": 1.1412587412587412,
+        "assign_rank_median": 1.0
+      },
+      "10": {
+        "makespan": 8,
+        "mean_load": 1.8412017167381973,
+        "zero_work_devs": 172,
+        "gini_workload": 0.39886591234230717,
+        "zero_work_share": 0.14763948497854076,
+        "assigned": 2145,
+        "capacity": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "preregistered": {
+    "H1": "gate_explicit_weight 随频率带单调递增（low < mid < high）",
+    "falsify_if": "无单调趋势即主张不成立",
+    "tests": [
+      "Friedman（三带×九格配对）",
+      "逐格严格单调计数",
+      "每格内 Spearman 趋势中位数",
+      "配对 Wilcoxon + Holm"
+    ]
+  },
+  "n_cells": 9,
+  "strictly_monotonic_cells": 9,
+  "non_monotonic_cells": [],
+  "friedman": {
+    "statistic": 18.0,
+    "p": 0.00012340980408667962,
+    "kendall_w": 1.0
+  },
+  "trend_spearman_on_band_means": {
+    "rho": 1.0,
+    "p": 0.0
+  },
+  "per_cell_spearman_median": 1.0,
+  "wilcoxon_holm": [
+    {
+      "pair": "low_vs_mid",
+      "p": 0.00390625,
+      "p_holm": 0.0078125
+    },
+    {
+      "pair": "mid_vs_high",
+      "p": 0.00390625,
+      "p_holm": 0.0078125
+    }
+  ],
+  "bands": [
+    {
+      "band": "low(<5)",
+      "mean": 0.271,
+      "sd": 0.0376,
+      "min": 0.2164,
+      "max": 0.3285,
+      "boot95ci": [
+        0.2482,
+        0.2939
+      ]
+    },
+    {
+      "band": "mid(5-19)",
+      "mean": 0.7614,
+      "sd": 0.0521,
+      "min": 0.6759,
+      "max": 0.8445,
+      "boot95ci": [
+        0.7294,
+        0.7942
+      ]
+    },
+    {
+      "band": "high(>=20)",
+      "mean": 0.9793,
+      "sd": 0.0068,
+      "min": 0.9684,
+      "max": 0.9907,
+      "boot95ci": [
+        0.9752,
+        0.9836
+      ]
+    }
+  ],
+  "per_dataset": {
+    "mf": {
+      "low(<5)": 0.2754,
+      "mid(5-19)": 0.7633,
+      "high(>=20)": 0.977,
+      "n": 3
+    },
+    "mc": {
+      "low(<5)": 0.2286,
+      "mid(5-19)": 0.7086,
+      "high(>=20)": 0.9751,
+      "n": 3
+    },
+    "gc": {
+      "low(<5)": 0.309,
+      "mid(5-19)": 0.8124,
+      "high(>=20)": 0.9856,
+      "n": 3
+    }
+  },
+  "verdict": "成立（九格全部 low<mid<high，整体差异与趋势同向）",
+  "note": "口径说明：三个带是同一格内的相关量，不能当独立样本做 KW；故主检验用 Friedman 与逐格单调计数，另一并报带均值的趋势 Spearman。"
+}

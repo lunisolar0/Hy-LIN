@@ -94,7 +94,7 @@ def main(dataset: str, seed: int, epochs: int = 60, bs: int = 1024, d: int = 128
     E_tr = encode(tr_idx).to(dev)
     E_va = encode(va_idx).to(dev)
     E_te = encode(te_idx).to(dev)
-    del bert
+    bert = None
     torch.cuda.empty_cache()
 
     src0 = torch.arange(n_bug, device=dev)

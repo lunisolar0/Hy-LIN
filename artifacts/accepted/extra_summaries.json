@@ -1,0 +1,593 @@
+{
+  "gradient": [
+    {
+      "dataset": "gc",
+      "seed": 42,
+      "steps": 1363,
+      "finite": true,
+      "clipped_steps": 3,
+      "clip_fraction": 0.0022010271460014674,
+      "valve_pre_median": 0.05053981907574115,
+      "valve_pre_max": 0.11003492631396228,
+      "test_mrr_diagnostic": 0.3856638967990875,
+      "epochs": 29
+    },
+    {
+      "dataset": "gc",
+      "seed": 43,
+      "steps": 1222,
+      "finite": true,
+      "clipped_steps": 1,
+      "clip_fraction": 0.0008183306055646482,
+      "valve_pre_median": 0.050573298916787385,
+      "valve_pre_max": 0.1311697427037587,
+      "test_mrr_diagnostic": 0.38466575741767883,
+      "epochs": 26
+    },
+    {
+      "dataset": "gc",
+      "seed": 44,
+      "steps": 1222,
+      "finite": true,
+      "clipped_steps": 3,
+      "clip_fraction": 0.0024549918166939444,
+      "valve_pre_median": 0.05027100104867559,
+      "valve_pre_max": 0.11651394340837225,
+      "test_mrr_diagnostic": 0.38590511679649353,
+      "epochs": 26
+    },
+    {
+      "dataset": "mc",
+      "seed": 42,
+      "steps": 1078,
+      "finite": true,
+      "clipped_steps": 12,
+      "clip_fraction": 0.011131725417439703,
+      "valve_pre_median": 0.055092855732839674,
+      "valve_pre_max": 0.08398461914600286,
+      "test_mrr_diagnostic": 0.22622577846050262,
+      "epochs": 22
+    },
+    {
+      "dataset": "mc",
+      "seed": 43,
+      "steps": 1127,
+      "finite": true,
+      "clipped_steps": 5,
+      "clip_fraction": 0.0044365572315882874,
+      "valve_pre_median": 0.05413873162853102,
+      "valve_pre_max": 0.07659020664137758,
+      "test_mrr_diagnostic": 0.2258952111005783,
+      "epochs": 23
+    },
+    {
+      "dataset": "mc",
+      "seed": 44,
+      "steps": 1274,
+      "finite": true,
+      "clipped_steps": 9,
+      "clip_fraction": 0.00706436420722135,
+      "valve_pre_median": 0.055866872127018095,
+      "valve_pre_max": 0.08791234243240062,
+      "test_mrr_diagnostic": 0.22766365110874176,
+      "epochs": 26
+    },
+    {
+      "dataset": "mf",
+      "seed": 42,
+      "steps": 400,
+      "finite": true,
+      "clipped_steps": 1,
+      "clip_fraction": 0.0025,
+      "valve_pre_median": 0.018134353320269817,
+      "valve_pre_max": 0.04514498163081212,
+      "test_mrr_diagnostic": 0.20901456475257874,
+      "epochs": 40
+    },
+    {
+      "dataset": "mf",
+      "seed": 43,
+      "steps": 360,
+      "finite": true,
+      "clipped_steps": 0,
+      "clip_fraction": 0.0,
+      "valve_pre_median": 0.01714786889901486,
+      "valve_pre_max": 0.04326147340874933,
+      "test_mrr_diagnostic": 0.21055437624454498,
+      "epochs": 36
+    },
+    {
+      "dataset": "mf",
+      "seed": 44,
+      "steps": 400,
+      "finite": true,
+      "clipped_steps": 0,
+      "clip_fraction": 0.0,
+      "valve_pre_median": 0.018532394682964647,
+      "valve_pre_max": 0.04409899158704592,
+      "test_mrr_diagnostic": 0.20991231501102448,
+      "epochs": 40
+    }
+  ],
+  "parameters": [
+    {
+      "dataset": "gc",
+      "seed": 42,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.04944956302642822,
+      "pre_max": 0.10817351192235947,
+      "post_median": 0.04944956302642822,
+      "post_max": 0.10817351192235947,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "gc",
+      "seed": 42,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.004638149868696928,
+      "pre_max": 0.034992463886737823,
+      "post_median": 0.004638149868696928,
+      "post_max": 0.034992463886737823,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "gc",
+      "seed": 42,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.1146058568556327e-05,
+      "pre_median": 0.00638041365891695,
+      "pre_max": 0.023583246394991875,
+      "post_median": 0.00638041365891695,
+      "post_max": 0.023583246394991875,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "gc",
+      "seed": 42,
+      "parameter": "valve.2.bias",
+      "pre_min": 1.2121859072067309e-11,
+      "pre_median": 0.0013573621399700642,
+      "pre_max": 0.010071277618408203,
+      "post_median": 0.0013573621399700642,
+      "post_max": 0.010071277618408203,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "gc",
+      "seed": 43,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.049416083842515945,
+      "pre_max": 0.12303292751312256,
+      "post_median": 0.049416083842515945,
+      "post_max": 0.12303292751312256,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "gc",
+      "seed": 43,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.004355577286332846,
+      "pre_max": 0.03182278573513031,
+      "post_median": 0.004355577286332846,
+      "post_max": 0.03182278573513031,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "gc",
+      "seed": 43,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.3168337318347767e-05,
+      "pre_median": 0.006610447773709893,
+      "pre_max": 0.03326993063092232,
+      "post_median": 0.006610447773709893,
+      "post_max": 0.03326993063092232,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "gc",
+      "seed": 43,
+      "parameter": "valve.2.bias",
+      "pre_min": 1.9483081814541947e-11,
+      "pre_median": 0.0012925054761581123,
+      "pre_max": 0.00899023748934269,
+      "post_median": 0.0012925054761581123,
+      "post_max": 0.00899023748934269,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "gc",
+      "seed": 44,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.049269065260887146,
+      "pre_max": 0.11535981297492981,
+      "post_median": 0.049269065260887146,
+      "post_max": 0.11535981297492981,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "gc",
+      "seed": 44,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.004207286052405834,
+      "pre_max": 0.024369362741708755,
+      "post_median": 0.004207286052405834,
+      "post_max": 0.024369362741708755,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "gc",
+      "seed": 44,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.572080327605363e-05,
+      "pre_median": 0.006162835750728846,
+      "pre_max": 0.022689273580908775,
+      "post_median": 0.006162835750728846,
+      "post_max": 0.022689273580908775,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "gc",
+      "seed": 44,
+      "parameter": "valve.2.bias",
+      "pre_min": 1.6626700016786344e-11,
+      "pre_median": 0.001320268027484417,
+      "pre_max": 0.008527076803147793,
+      "post_median": 0.001320268027484417,
+      "post_max": 0.008527076803147793,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mc",
+      "seed": 42,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.05386124551296234,
+      "pre_max": 0.0794341117143631,
+      "post_median": 0.05386124551296234,
+      "post_max": 0.0794341117143631,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mc",
+      "seed": 42,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.003966487478464842,
+      "pre_max": 0.0328708216547966,
+      "post_median": 0.00396523647941649,
+      "post_max": 0.0328708216547966,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mc",
+      "seed": 42,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.5733521649963222e-05,
+      "pre_median": 0.008543157484382391,
+      "pre_max": 0.042050641030073166,
+      "post_median": 0.008530049584805965,
+      "post_max": 0.042050641030073166,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mc",
+      "seed": 42,
+      "parameter": "valve.2.bias",
+      "pre_min": 3.250022473366698e-11,
+      "pre_median": 0.0012763646082021296,
+      "pre_max": 0.01060249749571085,
+      "post_median": 0.0012763646082021296,
+      "post_max": 0.01060249749571085,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mc",
+      "seed": 43,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.052708134055137634,
+      "pre_max": 0.07273793965578079,
+      "post_median": 0.052708134055137634,
+      "post_max": 0.07273793965578079,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mc",
+      "seed": 43,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.004341394640505314,
+      "pre_max": 0.029845669865608215,
+      "post_median": 0.004341394640505314,
+      "post_max": 0.029845669865608215,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mc",
+      "seed": 43,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.4874750377202872e-05,
+      "pre_median": 0.008490975014865398,
+      "pre_max": 0.032874107360839844,
+      "post_median": 0.008490975014865398,
+      "post_max": 0.032874107360839844,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mc",
+      "seed": 43,
+      "parameter": "valve.2.bias",
+      "pre_min": 7.815970093361102e-13,
+      "pre_median": 0.0014501030091196299,
+      "pre_max": 0.009783616289496422,
+      "post_median": 0.0014501030091196299,
+      "post_max": 0.009783616289496422,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mc",
+      "seed": 44,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.054610589519143105,
+      "pre_max": 0.08717481046915054,
+      "post_median": 0.054610589519143105,
+      "post_max": 0.08717481046915054,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mc",
+      "seed": 44,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.0044851519633084536,
+      "pre_max": 0.03910871222615242,
+      "post_median": 0.0044851519633084536,
+      "post_max": 0.03910871222615242,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mc",
+      "seed": 44,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.3261233107186854e-05,
+      "pre_median": 0.008550458122044802,
+      "pre_max": 0.030601026490330696,
+      "post_median": 0.008550458122044802,
+      "post_max": 0.030601026490330696,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mc",
+      "seed": 44,
+      "parameter": "valve.2.bias",
+      "pre_min": 6.475886493717553e-11,
+      "pre_median": 0.0014216515701264143,
+      "pre_max": 0.010439406149089336,
+      "post_median": 0.0014216515701264143,
+      "post_max": 0.010439406149089336,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mf",
+      "seed": 42,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.015279981307685375,
+      "pre_max": 0.03252103552222252,
+      "post_median": 0.015279981307685375,
+      "post_max": 0.03252103552222252,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mf",
+      "seed": 42,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.0019671607296913862,
+      "pre_max": 0.012760844081640244,
+      "post_median": 0.0019671607296913862,
+      "post_max": 0.012760844081640244,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mf",
+      "seed": 42,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.0798920811794233e-05,
+      "pre_median": 0.00786146940663457,
+      "pre_max": 0.032720569521188736,
+      "post_median": 0.00786146940663457,
+      "post_max": 0.032720569521188736,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mf",
+      "seed": 42,
+      "parameter": "valve.2.bias",
+      "pre_min": 8.86757334228605e-12,
+      "pre_median": 0.0009948197402991354,
+      "pre_max": 0.007421290967613459,
+      "post_median": 0.0009948197402991354,
+      "post_max": 0.007421290967613459,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mf",
+      "seed": 43,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.013716069515794516,
+      "pre_max": 0.031821463257074356,
+      "post_median": 0.013716069515794516,
+      "post_max": 0.031821463257074356,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mf",
+      "seed": 43,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.0018931737286038697,
+      "pre_max": 0.0165519081056118,
+      "post_median": 0.0018931737286038697,
+      "post_max": 0.0165519081056118,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mf",
+      "seed": 43,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.0993777323164977e-05,
+      "pre_median": 0.00750507484190166,
+      "pre_max": 0.03237968310713768,
+      "post_median": 0.00750507484190166,
+      "post_max": 0.03237968310713768,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mf",
+      "seed": 43,
+      "parameter": "valve.2.bias",
+      "pre_min": 1.0686562745831907e-11,
+      "pre_median": 0.0010388991213403642,
+      "pre_max": 0.008794909343123436,
+      "post_median": 0.0010388991213403642,
+      "post_max": 0.008794909343123436,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mf",
+      "seed": 44,
+      "parameter": "valve.0.weight",
+      "pre_min": 0.0,
+      "pre_median": 0.015277258586138487,
+      "pre_max": 0.03490801528096199,
+      "post_median": 0.015277258586138487,
+      "post_max": 0.03490801528096199,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mf",
+      "seed": 44,
+      "parameter": "valve.0.bias",
+      "pre_min": 0.0,
+      "pre_median": 0.0019020364852622151,
+      "pre_max": 0.010882807895541191,
+      "post_median": 0.0019020364852622151,
+      "post_max": 0.010882807895541191,
+      "zero_steps": 1
+    },
+    {
+      "dataset": "mf",
+      "seed": 44,
+      "parameter": "valve.2.weight",
+      "pre_min": 1.2132748452131636e-05,
+      "pre_median": 0.008017019834369421,
+      "pre_max": 0.03202012553811073,
+      "post_median": 0.008017019834369421,
+      "post_max": 0.03202012553811073,
+      "zero_steps": 0
+    },
+    {
+      "dataset": "mf",
+      "seed": 44,
+      "parameter": "valve.2.bias",
+      "pre_min": 2.2737367544323206e-13,
+      "pre_median": 0.000942182436119765,
+      "pre_max": 0.007074862718582153,
+      "post_median": 0.000942182436119765,
+      "post_max": 0.007074862718582153,
+      "zero_steps": 0
+    }
+  ],
+  "temporal": [
+    {
+      "dataset": "gc",
+      "kappa": 0.0,
+      "n": 3,
+      "val_mrr": 0.37416823705037433,
+      "test_mrr": 0.3854115903377533,
+      "test_sd_population": 0.0005364990402521633,
+      "selected_on_validation": false
+    },
+    {
+      "dataset": "gc",
+      "kappa": 1.0,
+      "n": 3,
+      "val_mrr": 0.3743667205174764,
+      "test_mrr": 0.38501879572868347,
+      "test_sd_population": 0.0008300118420319836,
+      "selected_on_validation": true
+    },
+    {
+      "dataset": "gc",
+      "kappa": 2.0,
+      "n": 3,
+      "val_mrr": 0.3736259440581004,
+      "test_mrr": 0.3848060667514801,
+      "test_sd_population": 0.0008318662953917957,
+      "selected_on_validation": false
+    },
+    {
+      "dataset": "mc",
+      "kappa": 0.0,
+      "n": 3,
+      "val_mrr": 0.31459443767865497,
+      "test_mrr": 0.22659488022327423,
+      "test_sd_population": 0.0007676900846388114,
+      "selected_on_validation": false
+    },
+    {
+      "dataset": "mc",
+      "kappa": 1.0,
+      "n": 3,
+      "val_mrr": 0.3145378530025482,
+      "test_mrr": 0.22672569255034128,
+      "test_sd_population": 0.000981408761415815,
+      "selected_on_validation": false
+    },
+    {
+      "dataset": "mc",
+      "kappa": 2.0,
+      "n": 3,
+      "val_mrr": 0.3146340052286784,
+      "test_mrr": 0.22761852542559305,
+      "test_sd_population": 0.0010775986920245784,
+      "selected_on_validation": true
+    },
+    {
+      "dataset": "mf",
+      "kappa": 0.0,
+      "n": 3,
+      "val_mrr": 0.31448912620544434,
+      "test_mrr": 0.2098270853360494,
+      "test_sd_population": 0.0006315076831520464,
+      "selected_on_validation": false
+    },
+    {
+      "dataset": "mf",
+      "kappa": 1.0,
+      "n": 3,
+      "val_mrr": 0.31480762362480164,
+      "test_mrr": 0.21135563651720682,
+      "test_sd_population": 0.001723947487764046,
+      "selected_on_validation": true
+    },
+    {
+      "dataset": "mf",
+      "kappa": 2.0,
+      "n": 3,
+      "val_mrr": 0.3144809504350026,
+      "test_mrr": 0.21133373181025186,
+      "test_sd_population": 0.001089364191878353,
+      "selected_on_validation": false
+    }
+  ]
+}

@@ -10,7 +10,7 @@ import os
 import sys
 from pathlib import Path
 
-ROOT = Path(os.environ.get("HXL_ROOT", "/data/projects/ys/Hy-LIN"))
+ROOT = Path(os.environ.get("HXL_ROOT", str(Path(__file__).resolve().parents[2])))
 sys.path.insert(0, str(ROOT / "scripts" / "baselines"))
 sys.path.insert(0, str(ROOT / "scripts" / "analysis"))
 

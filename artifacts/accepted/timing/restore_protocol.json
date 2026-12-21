@@ -1,0 +1,6 @@
+{
+  "amended": 1796260918.155015,
+  "raw_logit_identity": "not claimed; observed differences retained in prediction checks",
+  "verification": "all test queries, exact first-choice agreement, MRR/HR/NDCG absolute differences at most1e-6 before any timing; frozen weights and original seed-specific graph",
+  "scientific_ranking_results": "unchanged original archived matrices"
+}

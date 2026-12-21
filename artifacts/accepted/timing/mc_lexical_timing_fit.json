@@ -1,0 +1,10 @@
+{
+  "dataset": "mc",
+  "scope": "archived_seed42_classifier",
+  "model_fits": 0,
+  "timing_replicates": 3,
+  "model_seed": 42,
+  "full_test_restore_audit_queries": 11708,
+  "full_test_max_score_error": 1.1915031539189158e-07,
+  "reason": "matching archived classifier available; no redundant refit needed"
+}

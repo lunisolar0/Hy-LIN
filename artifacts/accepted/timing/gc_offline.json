@@ -1,0 +1,27 @@
+{
+  "dataset": "gc",
+  "application_cache_absent_before_prepare": true,
+  "preprocessing_cache_path": "results/timing/cold_preprocessing/gc/attempt_1796261226857408635/graph.pt",
+  "cold_preprocessing_ms": 58985.20765826106,
+  "stages": [
+    {
+      "stage": "all_record_encoding_including_encoder_load",
+      "ms": 57272.465236485004
+    },
+    {
+      "stage": "knn",
+      "ms": 367.7769675850868
+    },
+    {
+      "stage": "knn",
+      "ms": 45.37883773446083
+    },
+    {
+      "stage": "knn",
+      "ms": 45.47902196645737
+    }
+  ],
+  "n_records": 118572,
+  "includes": "read/split; encoder load+all texts; train/val/test kNN; developer graph; serialization",
+  "excludes": "optimizer training"
+}

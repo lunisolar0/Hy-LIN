@@ -40,7 +40,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path(os.environ.get("HXL_ROOT", "/data/projects/ys/Hy-LIN"))
+ROOT = Path(os.environ.get("HXL_ROOT", str(Path(__file__).resolve().parents[2])))
 OUT = ROOT / "results" / "cost_session"
 SEED = 42
 DATASETS = ("mf", "mc", "gc")

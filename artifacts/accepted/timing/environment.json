@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.8.0+cu128",
+  "gpu_exclusive_verified": true,
+  "lexical_scope": "GC/MF separate train-only timing fits; MC restored archived seed42 classifier; three timing replicates per dataset",
+  "cpu_threads": 4,
+  "cpu_scope": "same leased container, four numerical threads; physical host CPU sharing not excluded",
+  "cpu_model": "Intel(R) Xeon(R) Gold 6430",
+  "container_memory_limit": "128849018880",
+  "processes_at_end_uuid_pid_mib": "GPU-fcfb808a-74e5-0b1e-bf69-cebb68b48be2, 50197, 480\n",
+  "description": "models+training graph resident for online; raw query encode,exact top20 search,full model call,argsort,CPU return; request total includes component instrumentation; preprocessing separate empty cache"
+}

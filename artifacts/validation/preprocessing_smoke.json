@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "input_records": 512,
+  "embedding_shape": [
+    512,
+    384
+  ],
+  "retained_counts": {
+    "train": 410,
+    "val": 48,
+    "test": 46
+  },
+  "n_dev": 52,
+  "application_cache_absent_before_prepare": true,
+  "scope": "Actual frozen MiniLM text encoding and graph preparation on MF prefix; no benchmark metric claim"
+}

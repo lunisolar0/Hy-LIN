@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "recorded_utc": "2026-12-21T08:09:20.010063+00:00",
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.8.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "setup": "new isolated working copy and venv; recorded scientific packages reused through --system-site-packages; editable package installed with no dependency reinstall",
+    "fresh_all_wheel_install_tested": false
+  },
+  "functional_tests": {
+    "passed": 7,
+    "command": "python -m unittest discover -s tests -v",
+    "scope": "split/filter, metric reference/ties, held-out preprocessing invariance, legacy cache invalidation, exact gold-excluding pools, deterministic node2vec, GPU UUID/sharing detection"
+  },
+  "archived_table_checks": "validation/fast_checks.json",
+  "score_matrix_checks": {
+    "passed": true,
+    "matrices": 63,
+    "seed_averaged_query_RR_arrays_reproduced": 21,
+    "reference": "validation/scores_verification.json"
+  },
+  "query_statistics": {
+    "passed": true,
+    "paired_comparisons": 18,
+    "all_csv_numeric_fields_match_atol": 1e-12,
+    "bootstrap_draws_each": 10000,
+    "independent_and_block_resampling": true
+  },
+  "auxiliary_sensitivity": {
+    "passed": true,
+    "method_dataset_rows": 21,
+    "recomputed_JSON_equals_archived_JSON": true
+  },
+  "fresh_main_training": {
+    "dataset": "mf",
+    "seed": 42,
+    "epochs_ran": 40,
+    "best_epoch": 32,
+    "test_mrr": 0.20901456475257874,
+    "archived_same_seed_test_mrr": 0.21098542213439941,
+    "mrr_difference": -0.0019708573818206787,
+    "scope": "Full locked-budget training/validation/test and export on actual MF data, using copied archived frozen embeddings and graph; archive results not overwritten",
+    "reference": "validation/main_mf_seed42.json"
+  },
+  "cold_text_preprocessing": {
+    "passed": true,
+    "records": 512,
+    "reference": "validation/preprocessing_smoke.json"
+  },
+  "triagerx_training_smoke": {
+    "passed": true,
+    "epochs": 30,
+    "reference": "validation/triagerx_smoke.json",
+    "scope": "real CNN/optimizer/scheduler/validation selection/export with synthetic frozen features; no benchmark rerun"
+  },
+  "checkpoint_restoration": {
+    "passed": true,
+    "checkpoints": 9,
+    "top1_agreement_all": 1.0,
+    "max_absolute_metric_difference": 8.541345596313477e-05,
+    "max_absolute_MRR_difference": 7.048249244689941e-06,
+    "metric_tolerance": 0.0001,
+    "bitwise_logits_claimed": false,
+    "reference": "validation/checkpoint_restoration.json"
+  },
+  "timing_smoke": {
+    "passed": true,
+    "dataset": "mf",
+    "seed": 42,
+    "requests": 7,
+    "shared_gpu_explicitly_allowed": true,
+    "reference": "validation/timing_smoke_environment.json",
+    "requests_reference": "validation/timing_smoke_requests.json",
+    "scope": "actual raw-text encoder/search/model/sort/return and CPU lexical pipeline; timing fits reused; smoke values do not replace archived timing table"
+  },
+  "release_assets": {
+    "archives": 5,
+    "zip_member_CRC_checks": "all passed",
+    "server_SHA256_checked_before_publication": true,
+    "manifest": "release_assets.json"
+  },
+  "scope_limits": [
+    "Historical experiment grid and all 63 ranking runs were not retrained during artifact preparation.",
+    "The editable validation environment reused installed scientific packages; a clean installation of all wheels was not repeated.",
+    "Retraining and restored logits can vary with device/reduction order; released archived scores are the exact numerical analysis inputs."
+  ]
+}

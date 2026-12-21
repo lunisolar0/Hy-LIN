@@ -1,0 +1,1 @@
+{"dataset": "mf", "seed": 43, "exp_layers": 2, "imp_layers": 2, "mrr": 0.20877715945243835, "source": "loss/reweight"}

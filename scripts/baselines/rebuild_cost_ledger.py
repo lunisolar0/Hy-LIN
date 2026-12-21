@@ -17,7 +17,7 @@ import os
 import time
 from pathlib import Path
 
-ROOT = Path(os.environ.get("HXL_ROOT", "/data/projects/ys/Hy-LIN"))
+ROOT = Path(os.environ.get("HXL_ROOT", str(Path(__file__).resolve().parents[2])))
 OUT = ROOT / "results" / "baselines_cost.csv"
 FIELDS = ["ts", "method", "dataset", "seed", "wall_s", "params",
           "gpu_peak_mib", "rss_peak_gb", "n_dev", "test_n",

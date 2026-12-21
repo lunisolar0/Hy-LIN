@@ -1,0 +1,204 @@
+{
+  "input_audit": [
+    {
+      "dataset": "gc",
+      "auxiliary_texts": 163688,
+      "normalized_input_duplicates_train": 3,
+      "normalized_input_duplicates_validation": 0,
+      "normalized_input_duplicates_test": 0,
+      "retained_test_duplicates": 0,
+      "retained_test_queries": 11773,
+      "canonicalization": "actual DeepTriage clean_text; lowercase and collapse whitespace; no claim of physical issue identity"
+    },
+    {
+      "dataset": "mc",
+      "auxiliary_texts": 186173,
+      "normalized_input_duplicates_train": 204,
+      "normalized_input_duplicates_validation": 17,
+      "normalized_input_duplicates_test": 11,
+      "retained_test_duplicates": 10,
+      "retained_test_queries": 11708,
+      "canonicalization": "actual DeepTriage clean_text; lowercase and collapse whitespace; no claim of physical issue identity"
+    },
+    {
+      "dataset": "mf",
+      "auxiliary_texts": 138092,
+      "normalized_input_duplicates_train": 17,
+      "normalized_input_duplicates_validation": 3,
+      "normalized_input_duplicates_test": 4,
+      "retained_test_duplicates": 4,
+      "retained_test_queries": 2145,
+      "canonicalization": "actual DeepTriage clean_text; lowercase and collapse whitespace; no claim of physical issue identity"
+    }
+  ],
+  "sensitivity": [
+    {
+      "dataset": "gc",
+      "method": "hylin",
+      "full_mrr": 0.38614164421008756,
+      "nonduplicate_mrr": 0.38614164421008756,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "gc",
+      "method": "tfidf_svm",
+      "full_mrr": 0.37419908013318354,
+      "nonduplicate_mrr": 0.37419908013318354,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "gc",
+      "method": "deeptriage",
+      "full_mrr": 0.25005532546112713,
+      "nonduplicate_mrr": 0.25005532546112713,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "gc",
+      "method": "triagerx",
+      "full_mrr": 0.38012131285220496,
+      "nonduplicate_mrr": 0.38012131285220496,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "gc",
+      "method": "lightgcn",
+      "full_mrr": 0.018957355828920656,
+      "nonduplicate_mrr": 0.018957355828920656,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "gc",
+      "method": "cbtmf",
+      "full_mrr": 0.007822045194062916,
+      "nonduplicate_mrr": 0.007822045194062916,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "gc",
+      "method": "sclbt",
+      "full_mrr": 0.01981577325059944,
+      "nonduplicate_mrr": 0.01981577325059944,
+      "excluded": 0,
+      "kept": 11773
+    },
+    {
+      "dataset": "mc",
+      "method": "hylin",
+      "full_mrr": 0.22670175408959112,
+      "nonduplicate_mrr": 0.22678014989526765,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mc",
+      "method": "tfidf_svm",
+      "full_mrr": 0.2231792531410217,
+      "nonduplicate_mrr": 0.22329843794037005,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mc",
+      "method": "deeptriage",
+      "full_mrr": 0.16861405515640268,
+      "nonduplicate_mrr": 0.16869144809114528,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mc",
+      "method": "triagerx",
+      "full_mrr": 0.27151618646771203,
+      "nonduplicate_mrr": 0.2715112968099097,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mc",
+      "method": "lightgcn",
+      "full_mrr": 0.04132346955656977,
+      "nonduplicate_mrr": 0.0413483471786658,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mc",
+      "method": "cbtmf",
+      "full_mrr": 0.013225041057012672,
+      "nonduplicate_mrr": 0.01323041759054161,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mc",
+      "method": "sclbt",
+      "full_mrr": 0.029078903016834162,
+      "nonduplicate_mrr": 0.029062578630401157,
+      "excluded": 10,
+      "kept": 11698
+    },
+    {
+      "dataset": "mf",
+      "method": "hylin",
+      "full_mrr": 0.20932289580002736,
+      "nonduplicate_mrr": 0.2093088866770494,
+      "excluded": 4,
+      "kept": 2141
+    },
+    {
+      "dataset": "mf",
+      "method": "tfidf_svm",
+      "full_mrr": 0.2006554389374061,
+      "nonduplicate_mrr": 0.2005487665736902,
+      "excluded": 4,
+      "kept": 2141
+    },
+    {
+      "dataset": "mf",
+      "method": "deeptriage",
+      "full_mrr": 0.1599065007127588,
+      "nonduplicate_mrr": 0.15970375392273994,
+      "excluded": 4,
+      "kept": 2141
+    },
+    {
+      "dataset": "mf",
+      "method": "triagerx",
+      "full_mrr": 0.21040353610632495,
+      "nonduplicate_mrr": 0.21029034702460955,
+      "excluded": 4,
+      "kept": 2141
+    },
+    {
+      "dataset": "mf",
+      "method": "lightgcn",
+      "full_mrr": 0.07450662008357392,
+      "nonduplicate_mrr": 0.07416516428213797,
+      "excluded": 4,
+      "kept": 2141
+    },
+    {
+      "dataset": "mf",
+      "method": "cbtmf",
+      "full_mrr": 0.023321895232748347,
+      "nonduplicate_mrr": 0.023357670666295006,
+      "excluded": 4,
+      "kept": 2141
+    },
+    {
+      "dataset": "mf",
+      "method": "sclbt",
+      "full_mrr": 0.05779871154730269,
+      "nonduplicate_mrr": 0.05755344184546657,
+      "excluded": 4,
+      "kept": 2141
+    }
+  ]
+}

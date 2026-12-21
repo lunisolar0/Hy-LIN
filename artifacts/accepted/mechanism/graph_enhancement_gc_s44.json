@@ -1,0 +1,24 @@
+{
+  "cell": "gc_s44",
+  "preregistered": {
+    "H0": "学习到的增强权重与开发者 log(1+训练样本数) 无关（ρ=0）",
+    "H1": "增强权重随 log(degree) 上升（ρ>0）",
+    "falsify_if": "ρ < 0.1 即机制主张不成立"
+  },
+  "n_dev_considered": 2410,
+  "rho_learned_vs_log_degree": 0.0183,
+  "ci95_learned": [
+    -0.0272,
+    0.0625
+  ],
+  "rho_fixed_control_vs_log_degree": -0.5441,
+  "verdict": "不支持（照实报告）",
+  "note": "fixed control 是构造出来的同质图权重；若 learned 的 ρ 明显高于 control，才说明富集是学出来的而不是图构造自带的",
+  "weights": {
+    "learned_mean_by_band": {
+      "low": 0.060715,
+      "mid": 0.057864,
+      "high": 0.052525
+    }
+  }
+}

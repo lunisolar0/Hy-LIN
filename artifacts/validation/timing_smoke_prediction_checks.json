@@ -1,0 +1,21 @@
+[
+  {
+    "dataset": "mf",
+    "seed": 42,
+    "top1_agreement": 1.0,
+    "metric_deltas": {
+      "MRR": 0.0,
+      "HR@1": 0.0,
+      "HR@3": 0.0,
+      "HR@5": 0.0,
+      "HR@10": 0.0,
+      "NDCG@3": 0.0,
+      "NDCG@5": 0.0,
+      "NDCG@10": 0.0
+    },
+    "metric_atol": 0.0001,
+    "cached_logit_max_abs_error": 2.86102294921875e-06,
+    "fresh_encoder_min_cosine": 1.0,
+    "fresh_encoder_max_abs_error": 1.0756775736808777e-07
+  }
+]

@@ -25,6 +25,7 @@ def _node2vec_vectors(edges_src: np.ndarray, edges_dst: np.ndarray, n_bug: int, 
                       seed: int = 42) -> np.ndarray:
     import networkx as nx
     from gensim.models import Word2Vec
+    import zlib
 
     g = nx.Graph()
     n_owner = int(edges_dst.max()) + 1
@@ -33,6 +34,8 @@ def _node2vec_vectors(edges_src: np.ndarray, edges_dst: np.ndarray, n_bug: int, 
     nodes = list(g.nodes())
     rng = np.random.default_rng(seed)
     adj = {n: list(g.neighbors(n)) for n in nodes}
+
+    uniform_probs = {n: np.full(len(v), 1.0 / len(v), dtype=np.float64) for n,v in adj.items()}
 
     def walk(start: int) -> list[int]:
         path = [start]
@@ -45,16 +48,12 @@ def _node2vec_vectors(edges_src: np.ndarray, edges_dst: np.ndarray, n_bug: int, 
                 nxt = nbrs[rng.integers(len(nbrs))]
             else:
                 prev = path[-2]
-                weights = []
-                for nb in nbrs:
-                    if nb == prev:
-                        weights.append(1.0 / p)
-                    elif g.has_edge(nb, prev):
-                        weights.append(1.0)
-                    else:
-                        weights.append(1.0 / q)
-                w = np.asarray(weights, dtype=np.float64)
-                w = w / w.sum()
+                if p == 1.0 and q == 1.0:
+                    w = uniform_probs[cur]
+                else:
+                    weights = [1.0/p if nb == prev else (1.0 if g.has_edge(nb, prev) else 1.0/q) for nb in nbrs]
+                    w = np.asarray(weights, dtype=np.float64)
+                    w = w / w.sum()
                 nxt = nbrs[rng.choice(len(nbrs), p=w)]
             path.append(nxt)
         return [str(x) for x in path]
@@ -63,7 +62,7 @@ def _node2vec_vectors(edges_src: np.ndarray, edges_dst: np.ndarray, n_bug: int, 
     for n in nodes:
         for _ in range(walks_per_node):
             corpus.append(walk(n))
-    model = Word2Vec(corpus, vector_size=dim, window=5, min_count=0, sg=1, workers=8, epochs=3, seed=seed)
+    model = Word2Vec(corpus, vector_size=dim, window=5, min_count=0, sg=1, workers=1, epochs=3, seed=seed, hashfxn=lambda x: zlib.crc32(x.encode("utf-8")))
     vec = np.zeros((n_bug, dim), dtype=np.float32)
     for b in range(n_bug):
         key = str(b)
@@ -83,12 +82,15 @@ def node2vec_knn(bundle: dict, k: int, seed: int, dim: int = 64) -> tuple[torch.
     vn = vec / norm
 
     def knn_self(src: np.ndarray, exclude_self: bool) -> torch.Tensor:
-        sim = torch.from_numpy(src @ vn.T)
-        kk = k + 1 if exclude_self else k
-        if exclude_self:
-            rows = torch.arange(sim.size(0))
-            sim[rows, rows] = -1e9
-        return torch.topk(sim, kk, dim=-1).indices[:, :k]
+        chunks = []
+        target = torch.from_numpy(vn.T.copy())
+        for lo in range(0, len(src), 256):
+            sim = torch.from_numpy(src[lo:lo+256]) @ target
+            if exclude_self:
+                rows = torch.arange(sim.size(0))
+                sim[rows, rows + lo] = -1e9
+            chunks.append(torch.topk(sim, k, dim=-1).indices)
+        return torch.cat(chunks)
 
     train_knn = knn_self(vn, True)
     # 查询缺陷：用其文本近邻在结构空间的均值近似结构向量

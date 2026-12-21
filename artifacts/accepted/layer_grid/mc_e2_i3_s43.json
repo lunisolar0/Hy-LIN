@@ -1,0 +1,1 @@
+{"dataset": "mc", "seed": 43, "exp_layers": 2, "imp_layers": 3, "mrr": 0.22710062563419342, "source": "train"}

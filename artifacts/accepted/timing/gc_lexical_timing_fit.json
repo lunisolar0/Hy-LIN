@@ -1,0 +1,12 @@
+{
+  "dataset": "gc",
+  "scope": "fresh_train_only_timing_fit; original ranking matrices unchanged",
+  "reason": "archived GC and MC43/44 classifiers have incompatible old-split class dimensions",
+  "random_state": 20261203,
+  "training_rows": 94858,
+  "training_index_sha256": "55b84300f958a153dda8533fa55662527de21a3678c88471a98e8c69c1770dc9",
+  "fit_seconds_excluded_from_warm_latency": 3196.037048816681,
+  "validation": "manual full-candidate scoring checked against native decision_function",
+  "timing_replicates": 3,
+  "model_fits": 1
+}

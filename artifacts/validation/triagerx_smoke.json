@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "epochs": 30,
+  "selection": "validation MRR only",
+  "prediction_mode": "eval asserted on every no-grad head forward",
+  "forward_calls": {
+    "train": 90,
+    "eval": 99
+  },
+  "canonical_export_recovery": true,
+  "scope": "Real CNN/optimizer/scheduler/selection/export code on synthetic precomputed features; no benchmark retraining"
+}

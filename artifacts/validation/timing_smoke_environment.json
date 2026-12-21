@@ -1,0 +1,30 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.8.0+cu128",
+  "cpu_threads": 4,
+  "gpu_snapshots": [
+    {
+      "gpu": "a406db57-7277-a80c-f5a1-44e146e377a3",
+      "process_pid": 428831,
+      "other_pids": [
+        287070
+      ],
+      "shared_observed": true,
+      "processes": "GPU-a406db57-7277-a80c-f5a1-44e146e377a3, 287070, 5784\nGPU-9455cee4-1e4a-493b-afa6-ba3bd960d212, 421493, 4712\n"
+    },
+    {
+      "gpu": "a406db57-7277-a80c-f5a1-44e146e377a3",
+      "process_pid": 428831,
+      "other_pids": [
+        287070
+      ],
+      "shared_observed": true,
+      "processes": "GPU-a406db57-7277-a80c-f5a1-44e146e377a3, 287070, 5784\nGPU-a406db57-7277-a80c-f5a1-44e146e377a3, 428831, 1608\nGPU-9455cee4-1e4a-493b-afa6-ba3bd960d212, 421493, 4710\n"
+    }
+  ],
+  "allow_shared_gpu": true,
+  "physical_host_cpu_sharing": "not excluded",
+  "lexical_scope": "separate training-only timing fits unless explicit MC archived checkpoint supplied",
+  "online_scope": "resident encoder and training graph; raw query encoding, exact search, full model propagation, sorting and CPU return",
+  "cold_scope": "separate absent application cache; OS page cache not flushed; optimization excluded"
+}

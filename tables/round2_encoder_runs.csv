@@ -1,0 +1,28 @@
+dataset,encoder,seed,hidden,MRR,val_MRR,best_epoch,epochs_ran,preprocessing,source
+gc,minilm,42,384,0.3856638967990875,0.3737858235836029,19,29,none beyond frozen normalized MiniLM,results/gradient/gc_s42/metrics.json
+gc,minilm,43,384,0.38466575741767883,0.37414902448654175,16,26,none beyond frozen normalized MiniLM,results/gradient/gc_s43/metrics.json
+gc,minilm,44,384,0.38590511679649353,0.3745698630809784,16,26,none beyond frozen normalized MiniLM,results/gradient/gc_s44/metrics.json
+gc,bert,42,384,0.2865036129951477,0.27446359395980835,21,31,training-only centered leading-component removal,results/encoder_trainonly/gc_bert_s42/metrics.json
+gc,bert,43,384,0.28556305170059204,0.2742021679878235,18,28,training-only centered leading-component removal,results/encoder_trainonly/gc_bert_s43/metrics.json
+gc,bert,44,384,0.2883734703063965,0.27610522508621216,26,36,training-only centered leading-component removal,results/encoder_trainonly/gc_bert_s44/metrics.json
+gc,roberta,42,384,0.3013502061367035,0.2858021855354309,21,31,training-only centered leading-component removal,results/encoder_trainonly/gc_roberta_s42/metrics.json
+gc,roberta,43,384,0.30331510305404663,0.2867515981197357,25,35,training-only centered leading-component removal,results/encoder_trainonly/gc_roberta_s43/metrics.json
+gc,roberta,44,384,0.29970046877861023,0.28575512766838074,20,30,training-only centered leading-component removal,results/encoder_trainonly/gc_roberta_s44/metrics.json
+mc,minilm,42,384,0.22622577846050262,0.31501156091690063,12,22,none beyond frozen normalized MiniLM,results/gradient/mc_s42/metrics.json
+mc,minilm,43,384,0.2258952111005783,0.3146379888057709,13,23,none beyond frozen normalized MiniLM,results/gradient/mc_s43/metrics.json
+mc,minilm,44,384,0.22766365110874176,0.31413376331329346,16,26,none beyond frozen normalized MiniLM,results/gradient/mc_s44/metrics.json
+mc,bert,42,384,0.18008725345134735,0.2583441436290741,26,36,training-only centered leading-component removal,results/encoder_trainonly/mc_bert_s42/metrics.json
+mc,bert,43,384,0.17580410838127136,0.2566285729408264,20,30,training-only centered leading-component removal,results/encoder_trainonly/mc_bert_s43/metrics.json
+mc,bert,44,384,0.1777515411376953,0.2562951445579529,19,29,training-only centered leading-component removal,results/encoder_trainonly/mc_bert_s44/metrics.json
+mc,roberta,42,384,0.21053431928157806,0.2869200110435486,30,40,training-only centered leading-component removal,results/encoder_trainonly/mc_roberta_s42/metrics.json
+mc,roberta,43,384,0.20939692854881287,0.28238606452941895,35,40,training-only centered leading-component removal,results/encoder_trainonly/mc_roberta_s43/metrics.json
+mc,roberta,44,384,0.20949852466583252,0.28308001160621643,30,40,training-only centered leading-component removal,results/encoder_trainonly/mc_roberta_s44/metrics.json
+mf,minilm,42,384,0.20901456475257874,0.3167613744735718,32,40,none beyond frozen normalized MiniLM,results/gradient/mf_s42/metrics.json
+mf,minilm,43,384,0.21055437624454498,0.31148070096969604,26,36,none beyond frozen normalized MiniLM,results/gradient/mf_s43/metrics.json
+mf,minilm,44,384,0.20991231501102448,0.3152253031730652,33,40,none beyond frozen normalized MiniLM,results/gradient/mf_s44/metrics.json
+mf,bert,42,384,0.16938309371471405,0.24986161291599274,18,28,training-only centered leading-component removal,results/encoder_trainonly/mf_bert_s42/metrics.json
+mf,bert,43,384,0.17214682698249817,0.24882440268993378,21,31,training-only centered leading-component removal,results/encoder_trainonly/mf_bert_s43/metrics.json
+mf,bert,44,384,0.16705454885959625,0.24499472975730896,25,35,training-only centered leading-component removal,results/encoder_trainonly/mf_bert_s44/metrics.json
+mf,roberta,42,384,0.18479523062705994,0.2580743134021759,35,40,training-only centered leading-component removal,results/encoder_trainonly/mf_roberta_s42/metrics.json
+mf,roberta,43,384,0.18562553822994232,0.260897159576416,28,38,training-only centered leading-component removal,results/encoder_trainonly/mf_roberta_s43/metrics.json
+mf,roberta,44,384,0.18749575316905975,0.25475093722343445,31,40,training-only centered leading-component removal,results/encoder_trainonly/mf_roberta_s44/metrics.json

@@ -1,3 +1,4 @@
+# Historical simplified prototype. Accepted comparison: scripts/run_experiments.py --kind baselines
 """DeepTriage 近似（按原文：word2vec + BiLSTM + Attention + Softmax 分类）。
 为可跑性：Tokenizer 用 whitespace + vocab 30k，embedding 200 维随机初始化联合训练，
 BiLSTM(128x2) + additive attention + linear 全开发者分类头。"""

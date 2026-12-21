@@ -1,3 +1,4 @@
+# Historical simplified prototype. Accepted comparison: scripts/run_experiments.py --kind baselines
 """TriagerX 近似（按原文：Transformer 编码 bug 文本 + 分类头；身份特殊，评测仍放文本组）。
 实现：sentence-transformers MiniLM 编码后冻住 + 2 层 MLP 分类头（与 Hy-LIN 同编码器，保证公平）。"""
 import sys, argparse

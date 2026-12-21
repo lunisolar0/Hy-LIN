@@ -1,0 +1,35 @@
+{
+  "input_audit": [
+    {
+      "dataset": "gc",
+      "auxiliary_texts": 163688,
+      "normalized_input_duplicates_train": 3,
+      "normalized_input_duplicates_validation": 0,
+      "normalized_input_duplicates_test": 0,
+      "retained_test_duplicates": 0,
+      "retained_test_queries": 11773,
+      "canonicalization": "actual DeepTriage clean_text; lowercase and collapse whitespace; no claim of physical issue identity"
+    },
+    {
+      "dataset": "mc",
+      "auxiliary_texts": 186173,
+      "normalized_input_duplicates_train": 204,
+      "normalized_input_duplicates_validation": 17,
+      "normalized_input_duplicates_test": 11,
+      "retained_test_duplicates": 10,
+      "retained_test_queries": 11708,
+      "canonicalization": "actual DeepTriage clean_text; lowercase and collapse whitespace; no claim of physical issue identity"
+    },
+    {
+      "dataset": "mf",
+      "auxiliary_texts": 138092,
+      "normalized_input_duplicates_train": 17,
+      "normalized_input_duplicates_validation": 3,
+      "normalized_input_duplicates_test": 4,
+      "retained_test_duplicates": 4,
+      "retained_test_queries": 2145,
+      "canonicalization": "actual DeepTriage clean_text; lowercase and collapse whitespace; no claim of physical issue identity"
+    }
+  ],
+  "sensitivity": []
+}

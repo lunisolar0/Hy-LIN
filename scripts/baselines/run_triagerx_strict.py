@@ -135,7 +135,7 @@ def build_feat_inram(texts, idx, plms_by_dev, toks, dims, devices, bs=32, keep=6
         off += dm
     return out
 
-def main(dataset, seed, epochs=3, bs=16):
+def legacy_three_epoch_main(dataset, seed, epochs=3, bs=16):
     import time as _t; t0 = _t.time()
     torch.cuda.reset_peak_memory_stats() if torch.cuda.is_available() else None
     torch.manual_seed(seed); np.random.seed(seed)
@@ -226,5 +226,10 @@ def main(dataset, seed, epochs=3, bs=16):
                 cost=collect_cost(t0))
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("dataset"); ap.add_argument("seed", type=int)
-    a = ap.parse_args(); main(a.dataset, a.seed)
+    ap = argparse.ArgumentParser(description="Accepted protocol: full 30 epochs, validation selection, eval predictions")
+    ap.add_argument("dataset", choices=["gc", "mc", "mf"])
+    ap.add_argument("seed", type=int)
+    a = ap.parse_args()
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "secondre"))
+    from triagerx_full30 import main as accepted_main
+    accepted_main(['--datasets', a.dataset, '--seeds', str(a.seed), '--results', str(__import__("common").RES.parent)])

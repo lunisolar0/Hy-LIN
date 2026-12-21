@@ -1,0 +1,764 @@
+{
+  "passed": true,
+  "cells": [
+    {
+      "dataset": "gc",
+      "method": "hylin",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.681004713205425e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "hylin",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.4360039823912985e-09
+    },
+    {
+      "dataset": "gc",
+      "method": "hylin",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 7.190782247423755e-09
+    },
+    {
+      "dataset": "gc",
+      "method": "tfidf_svm",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.2254969539160498e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "tfidf_svm",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.2254969539160498e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "tfidf_svm",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.2254969539160498e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "deeptriage",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 1.1277569433865153e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "deeptriage",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 2.6135915931480014e-09
+    },
+    {
+      "dataset": "gc",
+      "method": "deeptriage",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -6.641156458098152e-09
+    },
+    {
+      "dataset": "gc",
+      "method": "triagerx",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 8.34355678991372e-09
+    },
+    {
+      "dataset": "gc",
+      "method": "triagerx",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 4.484898064038845e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "triagerx",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 1.3312838442747221e-08
+    },
+    {
+      "dataset": "gc",
+      "method": "lightgcn",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -3.016436475600237e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "lightgcn",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -8.852625368871436e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "lightgcn",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 7.006504681994485e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "cbtmf",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 1.2078440504714738e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "cbtmf",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -2.6631906575869113e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "cbtmf",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.1313957583303225e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "sclbt",
+      "seed": 42,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.7052294298824933e-10
+    },
+    {
+      "dataset": "gc",
+      "method": "sclbt",
+      "seed": 43,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -2.0222558107241273e-09
+    },
+    {
+      "dataset": "gc",
+      "method": "sclbt",
+      "seed": 44,
+      "shape": [
+        11773,
+        2418
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -9.621920621372126e-11
+    },
+    {
+      "dataset": "mc",
+      "method": "hylin",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 7.115628391396456e-06
+    },
+    {
+      "dataset": "mc",
+      "method": "hylin",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 6.087799098164481e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "hylin",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -5.6475971399461145e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "tfidf_svm",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -5.287692506072972e-10
+    },
+    {
+      "dataset": "mc",
+      "method": "tfidf_svm",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.1358616519574483e-08
+    },
+    {
+      "dataset": "mc",
+      "method": "tfidf_svm",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.1358616519574483e-08
+    },
+    {
+      "dataset": "mc",
+      "method": "deeptriage",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.037368421719087e-08
+    },
+    {
+      "dataset": "mc",
+      "method": "deeptriage",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 6.271679481306691e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "deeptriage",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -9.488769520116236e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "triagerx",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -2.4842588652873587e-08
+    },
+    {
+      "dataset": "mc",
+      "method": "triagerx",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 8.442859800172897e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "triagerx",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 2.376657964875406e-08
+    },
+    {
+      "dataset": "mc",
+      "method": "lightgcn",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -2.727952405634504e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "lightgcn",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.5449718587801087e-10
+    },
+    {
+      "dataset": "mc",
+      "method": "lightgcn",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 3.5595575029190307e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "cbtmf",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.7183773397266844e-09
+    },
+    {
+      "dataset": "mc",
+      "method": "cbtmf",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -8.67291983022711e-10
+    },
+    {
+      "dataset": "mc",
+      "method": "cbtmf",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -9.55198749957864e-11
+    },
+    {
+      "dataset": "mc",
+      "method": "sclbt",
+      "seed": 42,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 3.8812764807660827e-10
+    },
+    {
+      "dataset": "mc",
+      "method": "sclbt",
+      "seed": 43,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -6.225819478011818e-10
+    },
+    {
+      "dataset": "mc",
+      "method": "sclbt",
+      "seed": 44,
+      "shape": [
+        11708,
+        2234
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 1.2548521458044526e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "hylin",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.3620309324835489e-08
+    },
+    {
+      "dataset": "mf",
+      "method": "hylin",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -6.846966743578875e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "hylin",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -5.773808542386405e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "tfidf_svm",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 2.6256954110959185e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "tfidf_svm",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.066507088198776e-08
+    },
+    {
+      "dataset": "mf",
+      "method": "tfidf_svm",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.1517920783798985e-08
+    },
+    {
+      "dataset": "mf",
+      "method": "deeptriage",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -3.1879778539245507e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "deeptriage",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 1.7053759515661682e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "deeptriage",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.093133972229765e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "triagerx",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -3.4772130175220184e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "triagerx",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -4.639320316801587e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "triagerx",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 6.165007893077501e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "lightgcn",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 4.538422068711689e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "lightgcn",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 3.4970887713425824e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "lightgcn",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 5.4182214964670905e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "cbtmf",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 1.5888643907502331e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "cbtmf",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 2.7035100200190065e-10
+    },
+    {
+      "dataset": "mf",
+      "method": "cbtmf",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -1.8787318645241413e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "sclbt",
+      "seed": 42,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -3.5547629145815662e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "sclbt",
+      "seed": 43,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": 3.7528808324860385e-09
+    },
+    {
+      "dataset": "mf",
+      "method": "sclbt",
+      "seed": 44,
+      "shape": [
+        2145,
+        1165
+      ],
+      "finite": true,
+      "aligned_labels": true,
+      "cpu_tie_mrr_minus_recorded": -2.167909914085886e-09
+    }
+  ],
+  "matrices": 63,
+  "seed_averaged_query_RR_matches": 21,
+  "scope": "Shape, labels, finite values, CPU fixed-tie MRR within 0.001 of recorded device metrics; all published per-query RR reproduced to 1e-15"
+}

@@ -32,7 +32,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path(os.environ.get("HXL_ROOT", "/data/projects/ys/Hy-LIN"))
+ROOT = Path(os.environ.get("HXL_ROOT", str(Path(__file__).resolve().parents[2])))
 BASE = ROOT / "results" / "baselines"
 OUT = ROOT / "results" / "cost_clean"
 BACKUP = OUT / "backup"

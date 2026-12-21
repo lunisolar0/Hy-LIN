@@ -1,6 +1,13 @@
 __pycache__/
 *.py[cod]
 .venv/
+.hf_cache/
+.downloads/
+*.egg-info/
+build/
+dist/
+*.partial.json
+*.run.lock
 code/cache/
 code/outputs/
 results/

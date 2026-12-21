@@ -1,0 +1,48 @@
+{
+  "method": "sclbt",
+  "dataset": "mc",
+  "seed": 43,
+  "n_dev": 2234,
+  "test": {
+    "MRR": 0.0180909913033247,
+    "n": 11708,
+    "HR@1": 0.0,
+    "NDCG@1": 0.0,
+    "HR@3": 0.002135292161256075,
+    "NDCG@3": 0.0010676460806280375,
+    "HR@5": 0.006576699670404196,
+    "NDCG@5": 0.0027858170215040445,
+    "HR@10": 0.03894772753119469,
+    "NDCG@10": 0.013820857740938663
+  },
+  "extra": {
+    "strict_v2": true,
+    "encoder": "bert-frozen-cls",
+    "layers": 2,
+    "d": 128,
+    "tau": 0.5,
+    "add_ratio": 0.05,
+    "lam_cls": 1.0,
+    "lam_c": 0.05,
+    "note": "paper-faithful: bipartite GCN + 2-view InfoNCE + hypergraph homophily + multitask"
+  },
+  "cost": {
+    "wall_s": 305.5650317668915,
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "params": -1,
+    "gpu_peak_mib": 2221.7,
+    "rss_peak_gb": 2.05
+  },
+  "val": {
+    "MRR": 0.02142881229519844,
+    "n": 12102,
+    "HR@1": 0.0,
+    "NDCG@1": 0.0,
+    "HR@3": 0.004214179702103138,
+    "NDCG@3": 0.002107089851051569,
+    "HR@5": 0.007023632526397705,
+    "NDCG@5": 0.00319393421523273,
+    "HR@10": 0.04172863811254501,
+    "NDCG@10": 0.014983860775828362
+  }
+}

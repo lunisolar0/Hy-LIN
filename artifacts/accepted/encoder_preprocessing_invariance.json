@@ -1,0 +1,5 @@
+{
+  "heldout_counterfactual_does_not_change_fitted_statistics": true,
+  "training_outputs_bitwise_unchanged": true,
+  "finite": true
+}

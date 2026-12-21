@@ -200,10 +200,13 @@ def gate_summary(gate: torch.Tensor, counts: torch.Tensor) -> dict[str, float]:
 def repro_info():
     import subprocess
     try:
-        commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, timeout=10, cwd="/data/projects/ys/Hy-LIN").stdout.strip() or None
+        commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, timeout=10, cwd=Path(__file__).resolve().parents[2]).stdout.strip() or None
     except Exception:
         commit = None
-    return {"git_commit": commit, "hardware": "2x RTX 4090 24GB", "protocol": "EXPERIMENT_PROTOCOL.md v2.0"}
+    import platform
+    return {"git_commit": commit, "python": platform.python_version(), "torch": torch.__version__,
+            "cuda": torch.version.cuda, "protocol": "docs/REPRODUCIBILITY.md",
+            "hardware": [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())] or ["cpu"]}
 
 
 def main() -> None:
@@ -361,7 +364,16 @@ def main() -> None:
                 loss = per.mean()
             loss = loss + story_loss(s_exp, s_imp, target, counts_d, prior, args.tau, args.story)
             loss.backward()
-            torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
+            trace_path = os.environ.get("HXL_GRAD_TRACE")
+            if trace_path:
+                valve_grads = {name: param.grad.detach() for name,param in model.named_parameters() if name.startswith("valve.") and param.grad is not None}
+                pre = {name: float(g.norm().item()) for name,g in valve_grads.items()}
+                finite = all(bool(torch.isfinite(g).all().item()) for g in valve_grads.values())
+            total_norm = torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
+            if trace_path:
+                post = {name: float(g.norm().item()) for name,g in valve_grads.items()}
+                with open(trace_path,"a") as gf:
+                    gf.write(json.dumps({"epoch": epoch,"batch_start":start,"loss":float(loss.item()),"total_pre_clip_norm":float(total_norm.item()),"valve_pre":pre,"valve_post":post,"finite":finite})+"\n")
             optimizer.step()
             total_loss += float(loss.item()) * batch.numel()
             seen += batch.numel()

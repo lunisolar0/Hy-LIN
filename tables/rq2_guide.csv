@@ -5,5 +5,6 @@ text,mf,3,0.2093,0.0016
 random,gc,3,0.3375,0.0017
 random,mc,3,0.1936,0.002
 random,mf,3,0.195,0.005
-node2vec,mc,2,0.1065,0.003
-node2vec,mf,3,0.1043,0.012
+node2vec,gc,3,0.2199,0.004
+node2vec,mc,3,0.0583,0.0031
+node2vec,mf,3,0.0802,0.0033
